@@ -1,0 +1,330 @@
+id,village,claude_label,note
+INF-EDV-001,Edavanakkad,RENO,"existing building, roof renovated - existing house roof changed"
+INF-EDV-003,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-004,Edavanakkad,NEW,new building / roof - new white roof
+INF-EDV-008,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-009,Edavanakkad,NEW,new building / roof - new white buildings
+INF-EDV-012,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-014,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-016,Edavanakkad,UNSURE,unsure - no 2026 Wayback
+INF-EDV-017,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-018,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-019,Edavanakkad,NC,no change
+INF-EDV-022,Edavanakkad,NC,no change
+INF-EDV-023,Edavanakkad,UNSURE,unsure - no 2026 Wayback
+INF-EDV-025,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-029,Edavanakkad,NC,no change
+INF-EDV-030,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-031,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-032,Edavanakkad,NEW,new building / roof - new building on plot
+INF-EDV-034,Edavanakkad,NEW,new building / roof - new white roof
+INF-EDV-040,Edavanakkad,NC,no change
+INF-EDV-041,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-044,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-046,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-048,Edavanakkad,NEW,new building / roof - new white buildings
+INF-EDV-049,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-053,Edavanakkad,NEW,new building / roof - new white building
+INF-EDV-054,Edavanakkad,NC,no change
+INF-KRK-002,Karukutty,RENO,"existing building, roof renovated - existing building roof changed dark to white"
+INF-KRK-005,Karukutty,NEW,new building / roof - new white building / extension
+INF-KRK-006,Karukutty,NC,no change - same house
+INF-KRK-011,Karukutty,NC,no change
+INF-KRK-012,Karukutty,NEW,new building / roof - new white structure next to houses
+INF-KRK-015,Karukutty,RENO,"existing building, roof renovated - existing building roof brighter"
+INF-KRK-023,Karukutty,NEW,new building / roof - larger new white building replaces small house
+INF-KRK-025,Karukutty,NEW,new building / roof - new white building on plot
+INF-KRK-026,Karukutty,NEW,new building / roof - new white roof
+INF-KRK-030,Karukutty,NEW,new building / roof - new white building replacing small house
+INF-KRK-031,Karukutty,NEW,new building / roof - new white building
+INF-KRK-032,Karukutty,NEW,new building / roof - new white building on plot
+INF-KRK-034,Karukutty,NEW,new building / roof - new white roof
+INF-KRK-035,Karukutty,NEW,new building / roof - new white building
+INF-KRK-039,Karukutty,NEW,new building / roof - new building on layout plot
+INF-KRK-040,Karukutty,NEW,new building / roof - new white building
+INF-KRK-041,Karukutty,NEW,new building / roof - new white building
+INF-KRK-044,Karukutty,NEW,new building / roof - new white building
+INF-KRK-046,Karukutty,NC,no change - no clear building
+INF-KRK-051,Karukutty,NEW,new building / roof - new white building by road
+INF-KRK-052,Karukutty,NEW,new building / roof - new white roof
+INF-KRK-053,Karukutty,NEW,new building / roof - new white building
+INF-KRK-054,Karukutty,NEW,new building / roof - new white roof
+INF-KRK-058,Karukutty,RENO,"existing building, roof renovated - existing building roof brighter"
+INF-KRK-063,Karukutty,NEW,new building / roof - new white building on plot
+INF-KRK-066,Karukutty,NC,no change
+INF-KRK-068,Karukutty,NEW,new building / roof - foundation 2025 -> new building 2026
+INF-KRK-070,Karukutty,NEW,new building / roof - new white roof
+INF-KRK-071,Karukutty,NEW,new building / roof - new white building
+INF-KRK-072,Karukutty,NEW,new building / roof - new white building
+INF-KRK-073,Karukutty,NEW,new building / roof - new white building in clearing
+INF-KRK-076,Karukutty,NEW,new building / roof - new white building
+INF-KRK-080,Karukutty,NEW,new building / roof - new white building
+INF-KRK-082,Karukutty,NEW,new building / roof - new large white building
+INF-KRK-085,Karukutty,NEW,new building / roof - new white building
+INF-KRK-089,Karukutty,NEW,new building / roof - new white building
+INF-KRK-091,Karukutty,NEW,new building / roof - new white building
+INF-KRK-092,Karukutty,NEW,new building / roof - cleared plot 2025 -> new white building
+INF-KRK-094,Karukutty,UNSURE,unsure - no 2026 Wayback
+INF-KRK-095,Karukutty,NEW,new building / roof - new white building
+INF-KRK-098,Karukutty,NEW,new building / roof - new white building
+INF-KRK-100,Karukutty,RENO,"existing building, roof renovated - existing house; roof part brighter"
+INF-KRK-102,Karukutty,NEW,new building / roof - new white building
+INF-KRK-111,Karukutty,NEW,new building / roof - new white building
+INF-KRK-117,Karukutty,NEW,new building / roof - new white building
+INF-KRK-118,Karukutty,UNSURE,unsure - no 2026 Wayback
+INF-KRK-119,Karukutty,NC,no change
+INF-KRK-128,Karukutty,NEW,new building / roof - new white roof
+INF-KRK-129,Karukutty,NEW,new building / roof - new white building
+INF-KRK-130,Karukutty,NEW,new building / roof - new white building
+INF-KRK-135,Karukutty,NEW,new building / roof - new white building
+INF-KRK-136,Karukutty,NEW,new building / roof - cleared plot -> new building
+INF-KRK-137,Karukutty,NEW,new building / roof - new white roof
+INF-KRK-140,Karukutty,NEW,new building / roof - new white building
+INF-KRK-142,Karukutty,CLR,cleared site / construction - new foundation / construction
+INF-KZB-003,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-004,Kizhakkambalam,NEW,new building / roof - new white roof
+INF-KZB-006,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-008,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-014,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-023,Kizhakkambalam,NEW,new building / roof - foundation 2025 -> new building
+INF-KZB-027,Kizhakkambalam,NEW,new building / roof - new white building on cleared plot
+INF-KZB-032,Kizhakkambalam,CLR,cleared site / construction - new foundation / construction site
+INF-KZB-033,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-037,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-040,Kizhakkambalam,NEW,new building / roof - new white buildings
+INF-KZB-041,Kizhakkambalam,NEW,new building / roof - new white roof
+INF-KZB-045,Kizhakkambalam,RENO,"existing building, roof renovated - existing building roof brighter"
+INF-KZB-046,Kizhakkambalam,NEW,new building / roof - foundation 2025 -> new building
+INF-KZB-047,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-049,Kizhakkambalam,NEW,new building / roof - new white building on plot
+INF-KZB-050,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-051,Kizhakkambalam,NEW,new building / roof - new building on cleared plot
+INF-KZB-052,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-057,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-059,Kizhakkambalam,NEW,new building / roof - new white roof
+INF-KZB-061,Kizhakkambalam,NEW,new building / roof - new white building by road
+INF-KZB-062,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-064,Kizhakkambalam,RENO,"existing building, roof renovated - existing house roof changed"
+INF-KZB-065,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-066,Kizhakkambalam,NEW,new building / roof - new white roof
+INF-KZB-070,Kizhakkambalam,NC,no change - field no building
+INF-KZB-073,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-074,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-078,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-084,Kizhakkambalam,NEW,new building / roof - new white building on plot
+INF-KZB-088,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-091,Kizhakkambalam,NEW,new building / roof - new white building at edge
+INF-KZB-093,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-101,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-106,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-110,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-114,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-115,Kizhakkambalam,NEW,new building / roof - new white roof
+INF-KZB-120,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-123,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-125,Kizhakkambalam,CLR,cleared site / construction - new foundation / construction site
+INF-KZB-127,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-130,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-134,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-146,Kizhakkambalam,NEW,new building / roof - new white buildings
+INF-KZB-148,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-151,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-155,Kizhakkambalam,NEW,new building / roof - new villa buildings
+INF-KZB-157,Kizhakkambalam,NEW,new building / roof - new buildings under construction
+INF-KZB-158,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-160,Kizhakkambalam,NEW,new building / roof - new buildings
+INF-KZB-163,Kizhakkambalam,NEW,new building / roof - new large white building
+INF-KZB-169,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-170,Kizhakkambalam,NEW,new building / roof - new building on cleared plot
+INF-KZB-172,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-175,Kizhakkambalam,NC,no change
+INF-KZB-180,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-181,Kizhakkambalam,NEW,new building / roof - new large shed building
+INF-KZB-185,Kizhakkambalam,RENO,"existing building, roof renovated - existing house roof brighter"
+INF-KZB-188,Kizhakkambalam,CLR,cleared site / construction - new foundation / construction site
+INF-KZB-189,Kizhakkambalam,RENO,"existing building, roof renovated - existing house roof brighter"
+INF-KZB-193,Kizhakkambalam,NEW,new building / roof - new white building
+INF-KZB-194,Kizhakkambalam,NEW,new building / roof - new white roof
+INF-KZB-195,Kizhakkambalam,NEW,new building / roof - new white buildings
+INF-KNK-006,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-011,Kunnukara,RENO,"existing building, roof renovated - existing house roof changed"
+INF-KNK-013,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-017,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-018,Kunnukara,NEW,new building / roof - new white buildings
+INF-KNK-020,Kunnukara,NEW,new building / roof - new white buildings
+INF-KNK-021,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-022,Kunnukara,NC,no change
+INF-KNK-026,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-028,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-041,Kunnukara,RENO,"existing building, roof renovated - existing building roof brighter"
+INF-KNK-045,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-049,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-050,Kunnukara,NEW,new building / roof - new building
+INF-KNK-053,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-054,Kunnukara,RENO,"existing building, roof renovated - existing building roof changed"
+INF-KNK-056,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-061,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-066,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-068,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-070,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-077,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-079,Kunnukara,NEW,new building / roof - new building in trees
+INF-KNK-081,Kunnukara,NEW,new building / roof - new white building
+INF-KNK-082,Kunnukara,NEW,new building / roof - new white building
+INF-MKN-002,Mookkannoor,RENO,"existing building, roof renovated - existing building roof replaced"
+INF-MKN-004,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-006,Mookkannoor,NEW,new building / roof - new white roof
+INF-MKN-019,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-021,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-022,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-024,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-032,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-033,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-034,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-035,Mookkannoor,NEW,new building / roof - new building in trees
+INF-MKN-037,Mookkannoor,RENO,"existing building, roof renovated - existing building roof brighter"
+INF-MKN-039,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-041,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-044,Mookkannoor,NEW,new building / roof - new white roof
+INF-MKN-048,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-051,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-064,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-065,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-066,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-069,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-071,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-072,Mookkannoor,RENO,"existing building, roof renovated - existing house roof brighter"
+INF-MKN-073,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-074,Mookkannoor,NEW,new building / roof - new building blocks in compound
+INF-MKN-077,Mookkannoor,RENO,"existing building, roof renovated - existing building roof changed"
+INF-MKN-079,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-080,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-081,Mookkannoor,NEW,new building / roof - new white building in trees
+INF-MKN-083,Mookkannoor,RENO,"existing building, roof renovated - existing building roof brighter"
+INF-MKN-084,Mookkannoor,RENO,"existing building, roof renovated - existing building roof changed"
+INF-MKN-085,Mookkannoor,NEW,new building / roof - new white roof
+INF-MKN-086,Mookkannoor,RENO,"existing building, roof renovated - existing shed roof brighter"
+INF-MKN-092,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-093,Mookkannoor,NEW,new building / roof - new white buildings
+INF-MKN-095,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-098,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-101,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-103,Mookkannoor,RENO,"existing building, roof renovated - existing house roof brighter"
+INF-MKN-104,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-106,Mookkannoor,NEW,new building / roof - new white roof
+INF-MKN-113,Mookkannoor,UNSURE,unsure - no 2026 Wayback
+INF-MKN-115,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-122,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-123,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-127,Mookkannoor,NEW,new building / roof - new white building extension
+INF-MKN-129,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-130,Mookkannoor,NEW,new building / roof - new white buildings
+INF-MKN-132,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-133,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-134,Mookkannoor,NEW,new building / roof - new white roof
+INF-MKN-140,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-143,Mookkannoor,NEW,new building / roof - new white building in trees
+INF-MKN-148,Mookkannoor,RENO,"existing building, roof renovated - existing house roof brighter"
+INF-MKN-149,Mookkannoor,RENO,"existing building, roof renovated - existing house roof changed"
+INF-MKN-150,Mookkannoor,NEW,new building / roof - new building on plot
+INF-MKN-151,Mookkannoor,RENO,"existing building, roof renovated - existing house roof brighter"
+INF-MKN-159,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-163,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-166,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-167,Mookkannoor,NEW,new building / roof - new large industrial building
+INF-MKN-175,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-176,Mookkannoor,NEW,new building / roof - new white roof
+INF-MKN-178,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-180,Mookkannoor,NEW,new building / roof - new building wing / construction
+INF-MKN-181,Mookkannoor,NC,no change - quarry / bare rock
+INF-MKN-183,Mookkannoor,NEW,new building / roof - new white buildings
+INF-MKN-191,Mookkannoor,RENO,"existing building, roof renovated - existing house roof brighter"
+INF-MKN-192,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-193,Mookkannoor,NEW,new building / roof - new building
+INF-MKN-204,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-206,Mookkannoor,NEW,new building / roof - new building
+INF-MKN-207,Mookkannoor,RENO,"existing building, roof renovated - existing house roof brighter"
+INF-MKN-212,Mookkannoor,NEW,new building / roof - new white building
+INF-MKN-213,Mookkannoor,NEW,new building / roof - new white roof
+INF-PKD-002,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-004,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-005,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-006,Parakkadavu,NEW,new building / roof - foundation 2025 -> new building 2026
+INF-PKD-011,Parakkadavu,NEW,new building / roof - new white buildings
+INF-PKD-015,Parakkadavu,NC,no change
+INF-PKD-016,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-017,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-020,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-021,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-025,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-026,Parakkadavu,NEW,new building / roof - new white roofs
+INF-PKD-027,Parakkadavu,NEW,new building / roof - new white building on plot
+INF-PKD-030,Parakkadavu,RENO,"existing building, roof renovated - existing house roof changed"
+INF-PKD-031,Parakkadavu,NEW,new building / roof - new white roof extension
+INF-PKD-032,Parakkadavu,NEW,new building / roof - new white roof
+INF-PKD-033,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-034,Parakkadavu,NEW,new building / roof - new white buildings
+INF-PKD-035,Parakkadavu,NEW,new building / roof - new white roof
+INF-PKD-036,Parakkadavu,NEW,new building / roof - new white roof
+INF-PKD-037,Parakkadavu,NEW,new building / roof - new white building in trees
+INF-PKD-039,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-041,Parakkadavu,RENO,"existing building, roof renovated - existing house roof changed"
+INF-PKD-043,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-045,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-046,Parakkadavu,NEW,new building / roof - new large white building
+INF-PKD-049,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-050,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-055,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-056,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-060,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-062,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-066,Parakkadavu,NEW,new building / roof - new white roof
+INF-PKD-072,Parakkadavu,RENO,"existing building, roof renovated - existing building roof changed"
+INF-PKD-073,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-075,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-076,Parakkadavu,RENO,"existing building, roof renovated - existing house roof changed"
+INF-PKD-079,Parakkadavu,NC,no change
+INF-PKD-081,Parakkadavu,NEW,new building / roof - new white building on plot
+INF-PKD-083,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-084,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-092,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-095,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-099,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-102,Parakkadavu,NEW,new building / roof - new white roof
+INF-PKD-108,Parakkadavu,RENO,"existing building, roof renovated - existing building roof changed"
+INF-PKD-109,Parakkadavu,NEW,new building / roof - new warehouse construction (edge of existing patch)
+INF-PKD-110,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-112,Parakkadavu,NC,no change
+INF-PKD-114,Parakkadavu,NEW,new building / roof - new white roof
+INF-PKD-115,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-118,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-124,Parakkadavu,NEW,new building / roof - new building
+INF-PKD-125,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-127,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-130,Parakkadavu,NEW,new building / roof - new white roof
+INF-PKD-132,Parakkadavu,NC,no change
+INF-PKD-135,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-136,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-137,Parakkadavu,RENO,"existing building, roof renovated - existing building roof brighter"
+INF-PKD-140,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-142,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-143,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-149,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-152,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-154,Parakkadavu,NC,no change
+INF-PKD-155,Parakkadavu,RENO,"existing building, roof renovated - existing house roof changed"
+INF-PKD-159,Parakkadavu,NEW,new building / roof - cleared plot -> new building
+INF-PKD-161,Parakkadavu,NEW,new building / roof - new white roof
+INF-PKD-162,Parakkadavu,NC,no change
+INF-PKD-163,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-165,Parakkadavu,NEW,new building / roof - new white roof
+INF-PKD-166,Parakkadavu,RENO,"existing building, roof renovated - existing house roof changed"
+INF-PKD-168,Parakkadavu,NEW,new building / roof - new white roof in trees
+INF-PKD-171,Parakkadavu,RENO,"existing building, roof renovated - existing house roof brighter"
+INF-PKD-174,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-176,Parakkadavu,NC,no change
+INF-PKD-177,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-179,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-184,Parakkadavu,NEW,new building / roof - new white roofs
+INF-PKD-185,Parakkadavu,NEW,new building / roof - new white building
+INF-PKD-191,Parakkadavu,NEW,new building / roof - new white building

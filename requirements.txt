@@ -1,0 +1,4 @@
+earthengine-api
+pandas
+numpy
+scikit-learn   # only for train_L1.py

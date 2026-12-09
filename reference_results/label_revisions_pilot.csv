@@ -1,0 +1,28 @@
+id,new_label,reason
+KRK-011,NC,no visible change 2025 vs 2026
+KRK-032,VEG,new shade-net crop house not building
+KRK-042,VEG,trees thinned only no construction
+KRK-043,CLR,walled plots + small new structure
+KRK-063,NEW,construction site 2025 -> white roof 2026
+KZB-014,NC,no visible change inside patch
+KZB-020,NC,no visible change in wet field
+KZB-024,NC,river edge no change
+KZB-027,NEW,new grey roof inside patch 2026
+KZB-029,NC,patch is tree edge; clearing is outside patch
+KNK-004,NEW,new roof upper-right inside patch
+KNK-021,UNSURE,2025 image missing
+KNK-022,NC,patch is field edge; new houses outside patch
+MKN-010,CLR,existing shed; plot cleared around it
+MKN-056,NC,new house is outside patch; no change inside
+MKN-057,CLR,plot cleared along new boundary
+MKN-082,NC,patch is tree area; new shed outside patch
+MKN-088,CLR,plot cleared/earthwork
+MKN-090,NEW,new roof inside patch top
+MKN-093,CLR,new plot layout walls
+MKN-094,CLR,earthwork on ground no roof
+MKN-105,CLR,plot cleared bare inside patch
+MKN-111,NC,existing bare ground; tree edge only
+MKN-119,NEW,new white roof inside patch 2026
+MKN-133,NEW,new building at patch edge 2026
+MKN-132,CLR,plot cleared next to new houses
+PKD-060,NEW,new building inside patch 2026 (human label NC overridden)

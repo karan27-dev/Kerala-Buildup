@@ -1,0 +1,1627 @@
+id,village,score,label,stratum,set,terrain,taluk,grp,w,judged,t
+KRK-001,Karukutty,,UNSURE,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,False,False
+KRK-002,Karukutty,0.9426779153307627,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-003,Karukutty,0.8707268481706969,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-004,Karukutty,0.8982891474240776,VEG,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+KRK-005,Karukutty,0.7801469798830174,NC,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+KRK-006,Karukutty,0.8353773683491158,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-007,Karukutty,0.8046671855683475,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-008,Karukutty,0.7438479602168238,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-009,Karukutty,0.8330752117421817,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-010,Karukutty,0.42791436254095844,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+KRK-011,Karukutty,0.9195152655704164,NC,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+KRK-012,Karukutty,0.598478626763076,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+KRK-013,Karukutty,0.7505443116756939,VEG,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+KRK-014,Karukutty,0.9811182237773862,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-015,Karukutty,0.2958747642132081,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-016,Karukutty,0.7891777372848344,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-017,Karukutty,0.5952945061547671,VEG,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+KRK-018,Karukutty,0.8087505546822642,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-019,Karukutty,0.34133271386053327,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-020,Karukutty,0.4087521175194851,NC,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+KRK-021,Karukutty,0.515748922411496,VEG,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+KRK-022,Karukutty,0.5778816932775754,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+KRK-023,Karukutty,0.6258777483596836,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+KRK-024,Karukutty,0.3539873134306221,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-025,Karukutty,0.5046105892648665,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+KRK-026,Karukutty,0.665497784971271,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-027,Karukutty,0.825792920280284,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-028,Karukutty,0.14703811256822324,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-029,Karukutty,0.6028645582523461,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+KRK-030,Karukutty,0.7632694448416005,VEG,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+KRK-031,Karukutty,0.6128907797142944,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+KRK-032,Karukutty,0.4582136388039164,VEG,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+KRK-033,Karukutty,0.19796663292370334,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-034,Karukutty,0.3561586766984844,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-035,Karukutty,0.8729603759847598,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-036,Karukutty,0.4986293340334807,NC,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+KRK-037,Karukutty,0.09199014426793511,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-038,Karukutty,0.4349180101152108,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+KRK-039,Karukutty,0.9419978155754979,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-040,Karukutty,0.444148308525678,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+KRK-041,Karukutty,0.42100420197770083,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+KRK-042,Karukutty,0.33965171693834534,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-043,Karukutty,0.2177599068037311,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-044,Karukutty,0.5412401918543454,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+KRK-045,Karukutty,0.28142070393282154,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-046,Karukutty,0.3254891722857627,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-047,Karukutty,0.39581890248061163,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-048,Karukutty,0.23140746987321772,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-049,Karukutty,0.5078867191222882,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+KRK-050,Karukutty,0.13275350309388895,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-051,Karukutty,0.5695075540751682,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+KRK-052,Karukutty,0.4709243626464776,VEG,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+KRK-053,Karukutty,0.14249925791225643,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-054,Karukutty,0.2539321925969077,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-055,Karukutty,0.5411033276459867,VEG,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+KRK-056,Karukutty,0.17411349686273503,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-057,Karukutty,0.4170280816936278,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+KRK-058,Karukutty,0.49382873383130754,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+KRK-059,Karukutty,0.27250375874438243,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-060,Karukutty,0.5239137302039966,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+KRK-061,Karukutty,0.22339559559311511,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-062,Karukutty,0.17055113100149016,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-063,Karukutty,0.3672636342097673,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-064,Karukutty,0.10669721788481143,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-065,Karukutty,0.29779423276641975,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-066,Karukutty,0.10862361372289474,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-067,Karukutty,0.11573968144475001,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-068,Karukutty,0.14782026079906666,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-069,Karukutty,0.42359710877919937,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+KRK-070,Karukutty,0.15140697098691483,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-071,Karukutty,0.11834608927818951,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-072,Karukutty,,UNSURE,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,False,False
+KRK-073,Karukutty,0.3572588279701085,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-074,Karukutty,0.19300932887798763,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-075,Karukutty,0.3904056142841231,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-076,Karukutty,0.7547986479175538,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+KRK-077,Karukutty,0.261566344065136,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-078,Karukutty,0.1189367801730157,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-079,Karukutty,0.03582056280140988,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-080,Karukutty,0.6003956326676083,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+KRK-081,Karukutty,0.21344448553910048,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-082,Karukutty,0.09658978810464879,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-083,Karukutty,0.06942867268310379,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-084,Karukutty,0.08416655625750726,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-085,Karukutty,0.2630711745204528,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-086,Karukutty,0.04584454394864296,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-087,Karukutty,0.4046178885939634,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+KRK-088,Karukutty,0.3385064320504414,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-089,Karukutty,0.21017831266070505,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-090,Karukutty,0.06620846918529438,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-091,Karukutty,0.2849988659968107,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-092,Karukutty,0.06020213165327164,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-093,Karukutty,0.11839254843705663,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-094,Karukutty,0.029862462824128286,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-095,Karukutty,0.24710026861327652,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-096,Karukutty,0.16851061126116312,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-097,Karukutty,0.40395920367966626,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+KRK-098,Karukutty,0.024264558494051208,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-099,Karukutty,0.13419799320023046,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-100,Karukutty,0.1356040633940093,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-101,Karukutty,0.11881269083876753,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-102,Karukutty,0.03004819902688595,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-103,Karukutty,0.19819353757795377,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-104,Karukutty,0.20400532822794062,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-105,Karukutty,0.0807980249133566,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-106,Karukutty,,UNSURE,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,False,False
+KRK-107,Karukutty,0.01209174259542422,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-108,Karukutty,0.30821525104862735,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+KRK-109,Karukutty,0.10003007000194457,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-110,Karukutty,0.10303062292861324,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-111,Karukutty,0.12167951211681706,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-112,Karukutty,0.13967901617720835,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-113,Karukutty,0.03355364368757118,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-114,Karukutty,0.03509111949788716,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KRK-115,Karukutty,0.14800220038077413,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-001,Parakkadavu,0.9834018603887283,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-002,Parakkadavu,0.8407149891897185,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-003,Parakkadavu,0.5331873131042241,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+PKD-004,Parakkadavu,0.8001871130511405,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-005,Parakkadavu,0.6822033366360967,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-006,Parakkadavu,0.999216935445249,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-007,Parakkadavu,0.6421110463100158,VEG,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+PKD-008,Parakkadavu,0.8937080444226116,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-009,Parakkadavu,0.6488693536651903,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+PKD-010,Parakkadavu,0.639202148880574,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+PKD-011,Parakkadavu,0.7347974868040349,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-012,Parakkadavu,0.8523750459017269,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-013,Parakkadavu,0.4555224766004825,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+PKD-014,Parakkadavu,0.7372866264505377,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-015,Parakkadavu,0.3858662227106257,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-016,Parakkadavu,0.7828492123226177,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-017,Parakkadavu,0.6667975020074614,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-018,Parakkadavu,0.798313726607723,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-019,Parakkadavu,0.6536702544206543,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-020,Parakkadavu,0.8725730384045578,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-021,Parakkadavu,0.273299996979758,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-022,Parakkadavu,0.48420219498386025,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+PKD-023,Parakkadavu,0.7410761930421789,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-024,Parakkadavu,0.27119869898056903,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-025,Parakkadavu,0.2380379807247753,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-026,Parakkadavu,0.5990084403936011,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+PKD-027,Parakkadavu,0.17918792403710754,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-028,Parakkadavu,0.6111480536940056,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+PKD-029,Parakkadavu,0.20939631802601988,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-030,Parakkadavu,0.5905219850245003,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+PKD-031,Parakkadavu,0.3198370150854428,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-032,Parakkadavu,0.6540064425467349,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-033,Parakkadavu,0.20750413227107095,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-034,Parakkadavu,0.2565512828409876,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-035,Parakkadavu,0.6464236903867414,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+PKD-036,Parakkadavu,0.5114274590711068,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+PKD-037,Parakkadavu,0.20010152087810107,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+PKD-038,Parakkadavu,0.24890076445920642,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-039,Parakkadavu,0.600745167521559,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+PKD-040,Parakkadavu,0.6832403246108597,VEG,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+PKD-041,Parakkadavu,0.15617987785870527,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-042,Parakkadavu,0.9522410426617477,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-043,Parakkadavu,0.5050271895398961,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+PKD-044,Parakkadavu,0.3628021914160062,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-045,Parakkadavu,0.14305315202206273,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-046,Parakkadavu,0.28971448128594773,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-047,Parakkadavu,0.4894563566036833,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+PKD-048,Parakkadavu,0.22519459908849263,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-049,Parakkadavu,0.5421560174784339,VEG,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+PKD-050,Parakkadavu,0.3388574009268612,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-051,Parakkadavu,0.8392455066548,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-052,Parakkadavu,0.47766923296817254,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+PKD-053,Parakkadavu,0.4817900744912524,NC,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+PKD-054,Parakkadavu,0.12689172183832687,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-055,Parakkadavu,0.47572083213660493,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+PKD-056,Parakkadavu,0.999999995781873,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-057,Parakkadavu,0.1550092155994431,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-058,Parakkadavu,0.692113670017272,VEG,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+PKD-059,Parakkadavu,0.8625093155666756,NC,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+PKD-060,Parakkadavu,0.21786994232149723,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+PKD-061,Parakkadavu,0.30744087342550164,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-062,Parakkadavu,0.42664509403369316,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+PKD-063,Parakkadavu,0.31903917983604435,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-064,Parakkadavu,0.3020235182963681,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-065,Parakkadavu,0.8193487187138261,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-066,Parakkadavu,0.14566247214720462,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-067,Parakkadavu,0.41368267582527163,NC,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+PKD-068,Parakkadavu,0.10677588872706716,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-069,Parakkadavu,0.2027755857639016,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-070,Parakkadavu,0.08948626799878802,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-071,Parakkadavu,0.09685647131155299,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-072,Parakkadavu,0.19544485649805732,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-073,Parakkadavu,0.07967442854105049,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-074,Parakkadavu,0.5210053326879678,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+PKD-075,Parakkadavu,0.176618766523192,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-076,Parakkadavu,0.05197959503476481,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-077,Parakkadavu,0.5608193286955089,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+PKD-078,Parakkadavu,0.4312487309605195,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+PKD-079,Parakkadavu,0.6300247333051322,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+PKD-080,Parakkadavu,0.13906957716302135,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-081,Parakkadavu,0.5782497250775116,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+PKD-082,Parakkadavu,0.6856012182287571,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+PKD-083,Parakkadavu,0.20697636643445239,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-084,Parakkadavu,0.08837184599090589,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-085,Parakkadavu,0.07651940002205007,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-086,Parakkadavu,0.08132682694990288,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-087,Parakkadavu,0.08975905259544711,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-088,Parakkadavu,0.4621411169058693,NC,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+PKD-089,Parakkadavu,0.4772044738527031,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+PKD-090,Parakkadavu,0.10055040031072714,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-091,Parakkadavu,0.16980545025042354,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-092,Parakkadavu,0.3750709653256535,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+PKD-093,Parakkadavu,0.17047029999654734,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-094,Parakkadavu,0.06052362085478436,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-095,Parakkadavu,0.20032317793936405,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-096,Parakkadavu,0.20953271158624973,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-097,Parakkadavu,0.12075685792120225,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+PKD-098,Parakkadavu,0.9638033163676795,NC,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+PKD-099,Parakkadavu,0.8903631230596771,NC,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+PKD-100,Parakkadavu,0.04712168090694752,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+KNK-001,Kunnukara,0.44345740327100674,NC,ALL,Pilot (6 villages),plain,Paravur,KEEP,1.0,True,False
+KNK-002,Kunnukara,0.5020386616994486,NC,ALL,Pilot (6 villages),plain,Paravur,HIGH,1.0,True,False
+KNK-003,Kunnukara,0.8645673869805914,CLR,ALL,Pilot (6 villages),plain,Paravur,TOP,1.0,True,True
+KNK-004,Kunnukara,0.3075891346637398,NEW,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,True
+KNK-005,Kunnukara,0.44401892691024464,VEG,ALL,Pilot (6 villages),plain,Paravur,KEEP,1.0,True,False
+KNK-006,Kunnukara,0.9646403462827733,CLR,ALL,Pilot (6 villages),plain,Paravur,TOP,1.0,True,True
+KNK-007,Kunnukara,0.15942762862675627,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-008,Kunnukara,0.2656711971535182,NEW,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,True
+KNK-009,Kunnukara,0.5529415911157785,NEW,ALL,Pilot (6 villages),plain,Paravur,HIGH,1.0,True,True
+KNK-010,Kunnukara,0.19491260921890707,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-011,Kunnukara,0.5913806796580074,NEW,ALL,Pilot (6 villages),plain,Paravur,HIGH,1.0,True,True
+KNK-012,Kunnukara,0.7115337414399944,CLR,ALL,Pilot (6 villages),plain,Paravur,TOP,1.0,True,True
+KNK-013,Kunnukara,0.2334255645836499,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-014,Kunnukara,0.4013477357445107,NC,ALL,Pilot (6 villages),plain,Paravur,KEEP,1.0,True,False
+KNK-015,Kunnukara,0.1986156314342807,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-016,Kunnukara,0.08770318803888488,VEG,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-017,Kunnukara,0.98823629789502,NEW,ALL,Pilot (6 villages),plain,Paravur,TOP,1.0,True,True
+KNK-018,Kunnukara,0.19115927304304808,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-019,Kunnukara,0.17230680405728155,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-020,Kunnukara,0.22989692807011466,VEG,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-021,Kunnukara,0.23861598997598277,UNSURE,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,False,
+KNK-022,Kunnukara,0.1864498212354694,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-023,Kunnukara,0.1047899112672872,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-024,Kunnukara,0.35148079552061423,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-025,Kunnukara,0.3178213164879903,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-026,Kunnukara,0.09059692609811153,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KNK-027,Kunnukara,0.03250931641226924,NC,ALL,Pilot (6 villages),plain,Paravur,DROP,1.0,True,False
+KZB-001,Kizhakkambalam,0.9868208572600292,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-002,Kizhakkambalam,0.7004906840616824,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-003,Kizhakkambalam,0.8067284101260986,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-004,Kizhakkambalam,0.903500846704159,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-005,Kizhakkambalam,0.9909723239875772,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-006,Kizhakkambalam,0.7540586728337781,NEW,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-007,Kizhakkambalam,0.9299099564757682,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-008,Kizhakkambalam,0.5963030517927427,NEW,ALL,Pilot (6 villages),plain,Kunnathunad,HIGH,1.0,True,True
+KZB-009,Kizhakkambalam,0.909062568587532,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-010,Kizhakkambalam,0.5613213805040336,VEG,ALL,Pilot (6 villages),plain,Kunnathunad,HIGH,1.0,True,False
+KZB-011,Kizhakkambalam,0.6744565512696052,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-012,Kizhakkambalam,0.9867691335643921,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-013,Kizhakkambalam,0.6557502295868047,VEG,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,False
+KZB-014,Kizhakkambalam,0.7064692704275372,NC,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,False
+KZB-015,Kizhakkambalam,0.40484536182154274,NEW,ALL,Pilot (6 villages),plain,Kunnathunad,KEEP,1.0,True,True
+KZB-016,Kizhakkambalam,0.3889917688411177,NEW,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,True
+KZB-017,Kizhakkambalam,0.03598712707755833,NC,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,False
+KZB-018,Kizhakkambalam,0.5369797366896152,VEG,ALL,Pilot (6 villages),plain,Kunnathunad,HIGH,1.0,True,False
+KZB-019,Kizhakkambalam,0.14713109941194014,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,True
+KZB-020,Kizhakkambalam,0.9380659621674282,NC,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,False
+KZB-021,Kizhakkambalam,0.12514046061431258,NC,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,False
+KZB-022,Kizhakkambalam,0.5022037999012987,VEG,ALL,Pilot (6 villages),plain,Kunnathunad,HIGH,1.0,True,False
+KZB-023,Kizhakkambalam,0.8295333915382472,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-024,Kizhakkambalam,0.3090705320538225,NC,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,False
+KZB-025,Kizhakkambalam,0.05644048332925761,NC,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,False
+KZB-026,Kizhakkambalam,0.30696051274412606,NEW,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,True
+KZB-027,Kizhakkambalam,0.3415442486014359,NEW,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,True
+KZB-028,Kizhakkambalam,0.982586794904187,NC,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,False
+KZB-029,Kizhakkambalam,0.84371003640265,NC,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,False
+KZB-030,Kizhakkambalam,0.9979124315585385,NEW,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-031,Kizhakkambalam,0.1296991224672575,NC,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,False
+KZB-032,Kizhakkambalam,0.11022515641857031,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,True
+KZB-033,Kizhakkambalam,0.9116174128736199,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-034,Kizhakkambalam,0.42657755409643167,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,KEEP,1.0,True,True
+KZB-035,Kizhakkambalam,0.12142636296747875,NEW,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,True
+KZB-036,Kizhakkambalam,0.9978676630804463,CLR,ALL,Pilot (6 villages),plain,Kunnathunad,TOP,1.0,True,True
+KZB-037,Kizhakkambalam,0.064446382572765,NC,ALL,Pilot (6 villages),plain,Kunnathunad,DROP,1.0,True,False
+MKN-001,Mookkannoor,0.9019710247215138,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-002,Mookkannoor,0.9224716564328996,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-003,Mookkannoor,0.5190925037458073,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-004,Mookkannoor,0.5717741304923337,VEG,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+MKN-005,Mookkannoor,0.8592732987353402,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-006,Mookkannoor,0.7624760043912818,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-007,Mookkannoor,0.46889268487469016,VEG,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+MKN-008,Mookkannoor,0.698928852850719,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-009,Mookkannoor,0.7247700689438659,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-010,Mookkannoor,0.8797819057228516,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-011,Mookkannoor,0.5844149104700413,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-012,Mookkannoor,0.6401073980767802,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-013,Mookkannoor,0.4181435143869661,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-014,Mookkannoor,0.6473120777834142,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-015,Mookkannoor,0.8535725322744016,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-016,Mookkannoor,0.7328058472860272,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-017,Mookkannoor,0.4564814100248898,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-018,Mookkannoor,0.7243979320109137,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-019,Mookkannoor,0.9735656429655679,NC,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+MKN-020,Mookkannoor,0.9847039227185815,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-021,Mookkannoor,0.658179239440066,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-022,Mookkannoor,0.9932678233152787,NC,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+MKN-023,Mookkannoor,0.6238049041357342,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-024,Mookkannoor,0.9334235567449364,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-025,Mookkannoor,0.5952134598916221,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-026,Mookkannoor,0.7107991744334633,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-027,Mookkannoor,0.44185687513725797,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-028,Mookkannoor,0.8092377581997713,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-029,Mookkannoor,0.4850218268903353,NC,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+MKN-030,Mookkannoor,0.45171508288583573,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-031,Mookkannoor,0.8227864487360567,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-032,Mookkannoor,0.43846376253503416,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-033,Mookkannoor,0.7480374560824774,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-034,Mookkannoor,0.8152049475766951,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-035,Mookkannoor,0.4222792357232586,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-036,Mookkannoor,0.6681904525668009,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-037,Mookkannoor,0.7376096515974822,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-038,Mookkannoor,0.43088963584299184,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-039,Mookkannoor,0.7685022730096327,VEG,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+MKN-040,Mookkannoor,0.29295473903453934,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-041,Mookkannoor,0.798180560165271,VEG,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+MKN-042,Mookkannoor,0.33747751206818666,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-043,Mookkannoor,0.2586184006009383,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-044,Mookkannoor,0.4921695654038576,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-045,Mookkannoor,0.5493749190919524,VEG,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+MKN-046,Mookkannoor,0.8459009829178871,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-047,Mookkannoor,0.2002904348932244,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-048,Mookkannoor,0.16937839997553994,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-049,Mookkannoor,0.25365383978869366,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-050,Mookkannoor,0.3369106407564511,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-051,Mookkannoor,0.6587292302290473,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-052,Mookkannoor,0.43236147300760563,VEG,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+MKN-053,Mookkannoor,0.9292338922337259,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-054,Mookkannoor,0.6469299844053681,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+MKN-055,Mookkannoor,0.8091294565248267,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-056,Mookkannoor,0.14930214301895917,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-057,Mookkannoor,0.23907613234621136,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-058,Mookkannoor,0.12788074282257422,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-059,Mookkannoor,0.26088205226143696,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-060,Mookkannoor,0.365930235507446,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-061,Mookkannoor,0.3628345870257277,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-062,Mookkannoor,0.529337565234407,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-063,Mookkannoor,0.15455176568892384,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-064,Mookkannoor,0.4758982001927042,VEG,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+MKN-065,Mookkannoor,0.21392877123986825,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-066,Mookkannoor,0.6149798402250323,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-067,Mookkannoor,0.931266552034294,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-068,Mookkannoor,0.784766190729001,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-069,Mookkannoor,0.7688180374347192,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-070,Mookkannoor,0.2171195719962134,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-071,Mookkannoor,,UNSURE,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,False,False
+MKN-072,Mookkannoor,0.35042512543202703,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-073,Mookkannoor,0.22705349185925686,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-074,Mookkannoor,0.9800276057257893,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-075,Mookkannoor,0.13362581004603682,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-076,Mookkannoor,0.23421980797679148,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-077,Mookkannoor,0.19620848972903057,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-078,Mookkannoor,0.19894634275279105,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-079,Mookkannoor,0.21382119761808469,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-080,Mookkannoor,0.4697130766089282,CLR,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-081,Mookkannoor,0.24061226118844953,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-082,Mookkannoor,0.5226658613483102,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+MKN-083,Mookkannoor,0.42734234460374737,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-084,Mookkannoor,0.2477381390863086,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-085,Mookkannoor,0.29300913074607937,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-086,Mookkannoor,0.2710499328653114,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-087,Mookkannoor,0.7263848582307072,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-088,Mookkannoor,0.3039992583922134,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-089,Mookkannoor,0.4278475076941508,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-090,Mookkannoor,0.13715885529276547,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-091,Mookkannoor,0.4378722175876503,NC,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+MKN-092,Mookkannoor,0.3588880450640594,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-093,Mookkannoor,0.15616870023928067,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-094,Mookkannoor,0.5762301209803038,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-095,Mookkannoor,0.24529398672233985,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-096,Mookkannoor,0.19279372929770686,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-097,Mookkannoor,0.15325845341726058,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-098,Mookkannoor,0.10266975989459788,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-099,Mookkannoor,0.1392878815719785,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-100,Mookkannoor,0.20101430414418708,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-101,Mookkannoor,0.3407993650622263,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-102,Mookkannoor,0.1430746534296039,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-103,Mookkannoor,0.5079757050491963,NEW,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-104,Mookkannoor,0.35046584595207625,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-105,Mookkannoor,0.22220845435425157,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-106,Mookkannoor,0.10449046777441914,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-107,Mookkannoor,0.30753971803814695,VEG,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-108,Mookkannoor,0.3442566820370301,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-109,Mookkannoor,0.27824764592359896,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-110,Mookkannoor,0.023483019106540014,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-111,Mookkannoor,0.9106380438372076,NC,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,False
+MKN-112,Mookkannoor,0.14173555537853239,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-113,Mookkannoor,0.834195478412088,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-114,Mookkannoor,0.9514843562044255,CLR,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-115,Mookkannoor,0.07276619894757272,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-116,Mookkannoor,0.1457948592005807,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-117,Mookkannoor,0.11505942665912901,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-118,Mookkannoor,0.9041102016177278,NEW,ALL,Pilot (6 villages),plain,Aluva,TOP,1.0,True,True
+MKN-119,Mookkannoor,0.15208161996334518,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-120,Mookkannoor,0.05901178132840551,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-121,Mookkannoor,0.08543403370092005,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-122,Mookkannoor,0.6097948528524688,NC,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,False
+MKN-123,Mookkannoor,0.3394424361420943,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-124,Mookkannoor,0.05923115106825207,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-125,Mookkannoor,0.062033007690355295,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-126,Mookkannoor,0.12143146032692703,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-127,Mookkannoor,0.5197944161267057,CLR,ALL,Pilot (6 villages),plain,Aluva,HIGH,1.0,True,True
+MKN-128,Mookkannoor,0.41023348227074224,NEW,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,True
+MKN-129,Mookkannoor,0.12446796202897109,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-130,Mookkannoor,0.049392977933989266,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-131,Mookkannoor,0.034270023978328304,NC,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,False
+MKN-132,Mookkannoor,0.03364090553293228,CLR,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-133,Mookkannoor,0.2285241811881028,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-134,Mookkannoor,0.01873265325137016,NEW,ALL,Pilot (6 villages),plain,Aluva,DROP,1.0,True,True
+MKN-135,Mookkannoor,0.40535390924024833,VEG,ALL,Pilot (6 villages),plain,Aluva,KEEP,1.0,True,False
+EDV-001,Edavanakkad,0.5685643933991618,NC,ALL,Pilot (6 villages),plain,Kochi,HIGH,1.0,True,False
+EDV-002,Edavanakkad,0.3130392285218241,NC,ALL,Pilot (6 villages),plain,Kochi,DROP,1.0,True,False
+MJP-001,Manjapra,0.3548294676022562,NEW,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+MJP-002,Manjapra,0.8697621161703557,NEW,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+MJP-003,Manjapra,0.749935609047569,CLR,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+MJP-004,Manjapra,0.5410096488222044,CLR,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,True
+MJP-005,Manjapra,0.5704732489586131,VEG,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,False
+MJP-006,Manjapra,0.4310534498186434,NC,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,False
+MJP-007,Manjapra,0.351843646312684,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-008,Manjapra,0.8563645609935544,CLR,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+MJP-009,Manjapra,0.83675210169867,VEG,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,False
+MJP-010,Manjapra,0.5043586726259235,CLR,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,True
+MJP-011,Manjapra,0.9290860194959606,CLR,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+MJP-012,Manjapra,0.48592360102953386,NEW,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,True
+MJP-013,Manjapra,0.6182149744372,CLR,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,True
+MJP-014,Manjapra,0.3865283520864653,CLR,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+MJP-015,Manjapra,0.4338426895241096,NEW,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,True
+MJP-016,Manjapra,0.4380994234284192,NC,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,False
+MJP-017,Manjapra,0.6979713501006318,CLR,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+MJP-018,Manjapra,0.35505386775747877,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-019,Manjapra,0.6205369659350276,NC,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,False
+MJP-020,Manjapra,0.29421696507513045,NEW,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+MJP-021,Manjapra,0.43990646468077754,VEG,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,False
+MJP-022,Manjapra,0.30036694007409226,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-023,Manjapra,0.3339464148502407,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-024,Manjapra,0.14826147476664145,NEW,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+MJP-025,Manjapra,0.49325302779258245,CLR,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,True
+MJP-026,Manjapra,0.8403193118421227,NEW,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+MJP-027,Manjapra,0.21121102328139849,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-028,Manjapra,0.3043822503494069,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-029,Manjapra,0.38547860247374444,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-030,Manjapra,0.24830244423684453,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-031,Manjapra,0.14003978996933591,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-032,Manjapra,0.8653059642802982,NEW,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+MJP-033,Manjapra,0.5857001484575136,CLR,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,True
+MJP-034,Manjapra,0.21469591570668278,NEW,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+MJP-035,Manjapra,0.8889736357743865,NEW,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+MJP-036,Manjapra,0.2310662576276187,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-037,Manjapra,0.0904324040854355,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-038,Manjapra,0.7744391199023187,NEW,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+MJP-039,Manjapra,0.06374429255466078,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-040,Manjapra,0.43798225471453384,NEW,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,True
+MJP-041,Manjapra,0.5702516860490647,VEG,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,False
+MJP-042,Manjapra,0.12733226580073154,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-043,Manjapra,0.14736202684750688,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-044,Manjapra,0.1599847572074431,CLR,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+MJP-045,Manjapra,0.269692730704644,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-046,Manjapra,0.15548850500981515,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-047,Manjapra,0.08045545050256178,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-048,Manjapra,0.2817910401573766,CLR,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+MJP-049,Manjapra,0.06874671648258061,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-050,Manjapra,0.43356929112797293,NEW,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,True
+MJP-051,Manjapra,0.5240628153568483,CLR,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,True
+MJP-052,Manjapra,0.06820285567772812,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-053,Manjapra,0.05908382022426259,CLR,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+MJP-054,Manjapra,0.14301435390558737,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-055,Manjapra,0.017685045270446346,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-056,Manjapra,0.02988105221324527,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+MJP-057,Manjapra,0.5228034483497692,VEG,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,False
+TRV-001,Thuravoor,0.6501214874539126,VEG,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,False
+TRV-002,Thuravoor,0.9760456079444454,CLR,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+TRV-003,Thuravoor,0.5371132347401731,NC,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,False
+TRV-004,Thuravoor,0.3743070609037542,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-005,Thuravoor,0.2512235688622044,NEW,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+TRV-006,Thuravoor,0.2238068740865829,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-007,Thuravoor,0.3434978627454403,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-008,Thuravoor,0.47865873576446977,VEG,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,False
+TRV-009,Thuravoor,0.403399626797759,NC,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,False
+TRV-010,Thuravoor,0.27971773113742837,CLR,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+TRV-011,Thuravoor,0.5649798625780063,CLR,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,True
+TRV-012,Thuravoor,0.22492761837834394,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-013,Thuravoor,0.24563488616177556,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-014,Thuravoor,0.16118187965211447,CLR,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+TRV-015,Thuravoor,0.2826872462257146,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-016,Thuravoor,0.4876643126074242,NC,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,False
+TRV-017,Thuravoor,0.2282188473352949,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-018,Thuravoor,0.18481828219810387,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-019,Thuravoor,0.3949149175812156,NEW,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+TRV-020,Thuravoor,0.7865393786259485,NEW,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+TRV-021,Thuravoor,0.6928217155553622,CLR,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+TRV-022,Thuravoor,0.18650485376854484,CLR,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+TRV-023,Thuravoor,0.15885200101689445,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-024,Thuravoor,0.12024374924976329,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-025,Thuravoor,0.14883871902625725,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-026,Thuravoor,0.20515666618673975,NEW,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+TRV-027,Thuravoor,0.10135288417639496,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-028,Thuravoor,0.13786796647099214,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-029,Thuravoor,0.7225305445720251,VEG,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,False
+TRV-030,Thuravoor,0.0612580390229514,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-031,Thuravoor,0.14817215041909162,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-032,Thuravoor,0.3609746410012186,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-033,Thuravoor,0.41936472674119735,NEW,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,True
+TRV-034,Thuravoor,0.18744798526613118,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-035,Thuravoor,0.18248088895366935,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-036,Thuravoor,0.38943337178449877,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-037,Thuravoor,0.0475720430690964,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-038,Thuravoor,0.6095978198834523,CLR,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,True
+TRV-039,Thuravoor,0.6116342706458425,CLR,ALL,Test A (5 villages),plain,Aluva,HIGH,1.0,True,True
+TRV-040,Thuravoor,0.13735324339188845,CLR,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+TRV-041,Thuravoor,0.460460345717913,NC,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,False
+TRV-042,Thuravoor,0.10546274705974523,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-043,Thuravoor,0.47632831184861685,NC,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,False
+TRV-044,Thuravoor,0.29772563579918815,NEW,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+TRV-045,Thuravoor,0.1606610417102945,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-046,Thuravoor,0.4345770766536802,VEG,ALL,Test A (5 villages),plain,Aluva,KEEP,1.0,True,False
+TRV-047,Thuravoor,0.14224105028466996,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-048,Thuravoor,0.10442659565971303,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-049,Thuravoor,0.1259421990981874,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-050,Thuravoor,0.25048248160038383,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-051,Thuravoor,0.11306595113008144,CLR,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+TRV-052,Thuravoor,0.8340339724859381,CLR,ALL,Test A (5 villages),plain,Aluva,TOP,1.0,True,True
+TRV-053,Thuravoor,0.05925500716557503,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-054,Thuravoor,0.035121509140005926,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-055,Thuravoor,0.08609502252109154,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-056,Thuravoor,0.02888805466213227,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-057,Thuravoor,0.13778065102519202,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-058,Thuravoor,0.1417395851131858,VEG,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-059,Thuravoor,0.07405989028884785,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-060,Thuravoor,0.03822925784820319,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-061,Thuravoor,0.09302382254737197,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-062,Thuravoor,0.07523200214489255,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-063,Thuravoor,0.04820681617901494,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-064,Thuravoor,0.03542982329285792,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-065,Thuravoor,0.028779259700012574,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-066,Thuravoor,0.07319806708482246,NC,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,False
+TRV-067,Thuravoor,0.020505528630229693,NEW,ALL,Test A (5 villages),plain,Aluva,DROP,1.0,True,True
+EZK-001,Ezhikkara,0.4262160979807354,NC,ALL,Test A (5 villages),plain,Paravur,KEEP,1.0,True,False
+EZK-002,Ezhikkara,0.38964835685778665,NEW,ALL,Test A (5 villages),plain,Paravur,DROP,1.0,True,True
+EZK-003,Ezhikkara,0.3329686946305343,NC,ALL,Test A (5 villages),plain,Paravur,DROP,1.0,True,False
+EZK-004,Ezhikkara,0.39441692290980523,NC,ALL,Test A (5 villages),plain,Paravur,DROP,1.0,True,False
+EZK-005,Ezhikkara,0.5512382004820711,NEW,ALL,Test A (5 villages),plain,Paravur,HIGH,1.0,True,True
+PLP-001,Pallippuram,0.3505508401146198,NC,ALL,Test A (5 villages),plain,Kochi,DROP,1.0,True,False
+PLP-002,Pallippuram,0.14740396141906564,NC,ALL,Test A (5 villages),plain,Kochi,DROP,1.0,True,False
+PLP-003,Pallippuram,0.36307116298789266,NC,ALL,Test A (5 villages),plain,Kochi,DROP,1.0,True,False
+PLP-004,Pallippuram,0.7578935090582406,NEW,ALL,Test A (5 villages),plain,Kochi,TOP,1.0,True,True
+PLP-005,Pallippuram,0.3783591508689606,CLR,ALL,Test A (5 villages),plain,Kochi,DROP,1.0,True,True
+PLP-006,Pallippuram,0.9485519731094744,NC,ALL,Test A (5 villages),plain,Kochi,TOP,1.0,True,False
+PLP-007,Pallippuram,0.7823728290016171,CLR,ALL,Test A (5 villages),plain,Kochi,TOP,1.0,True,True
+PLP-008,Pallippuram,0.6827140541005949,NEW,ALL,Test A (5 villages),plain,Kochi,TOP,1.0,True,True
+PLP-009,Pallippuram,0.06206136309282915,NC,ALL,Test A (5 villages),plain,Kochi,DROP,1.0,True,False
+PLP-010,Pallippuram,0.07263950399058063,NC,ALL,Test A (5 villages),plain,Kochi,DROP,1.0,True,False
+PLP-011,Pallippuram,0.04100271866346491,NC,ALL,Test A (5 villages),plain,Kochi,DROP,1.0,True,False
+PLP-012,Pallippuram,0.012085301894678682,NC,ALL,Test A (5 villages),plain,Kochi,DROP,1.0,True,False
+PLP-013,Pallippuram,0.08915499782173845,NC,ALL,Test A (5 villages),plain,Kochi,DROP,1.0,True,False
+NYB-001,Nayarambalam,0.4491817087478271,NC,ALL,Test A (5 villages),plain,Kochi,KEEP,1.0,True,False
+NYB-002,Nayarambalam,0.8288539808095979,CLR,ALL,Test A (5 villages),plain,Kochi,TOP,1.0,True,True
+KZP-001,Kuzhuppilly,0.5573619130014361,NEW,KEEP,Group G1,plain,Kochi,HIGH,3.2,True,True
+KZP-002,Kuzhuppilly,0.053541647534018966,NEW,DROP,Group G1,plain,Kochi,DROP,5.916666666666667,True,True
+AL975-001,Aluva town 627975,0.9995063656950376,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-002,Aluva town 627975,0.9993618412852006,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-003,Aluva town 627975,0.9731050793599243,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-004,Aluva town 627975,0.9591960281091663,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-005,Aluva town 627975,0.8930147838048709,NC,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,False
+AL975-006,Aluva town 627975,0.4126255022664158,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL975-007,Aluva town 627975,0.7910566571645694,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-008,Aluva town 627975,0.9789722559779666,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-009,Aluva town 627975,0.8898398790481058,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-010,Aluva town 627975,0.9628787427000526,CLR,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL975-011,Aluva town 627975,0.9683905868800979,CLR,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL975-012,Aluva town 627975,0.5705903715009654,NC,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,False
+AL975-013,Aluva town 627975,0.9356065216671995,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-014,Aluva town 627975,0.4783185807787705,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL975-015,Aluva town 627975,0.22195160150377588,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-016,Aluva town 627975,0.6981426825728734,NEW,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL975-017,Aluva town 627975,0.2765123660974834,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-018,Aluva town 627975,0.9267980820202675,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-019,Aluva town 627975,0.3523325596475856,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-020,Aluva town 627975,0.5340955405920239,CLR,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,True
+AL975-021,Aluva town 627975,0.9722094812334251,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-022,Aluva town 627975,0.24564944303190808,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-023,Aluva town 627975,0.24704480448002336,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-024,Aluva town 627975,0.4666926676992126,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL975-025,Aluva town 627975,0.37596280748827754,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-026,Aluva town 627975,0.2556420707788575,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-027,Aluva town 627975,0.4501863341851959,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL975-028,Aluva town 627975,0.2999205050294534,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-029,Aluva town 627975,0.38574929456504514,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-030,Aluva town 627975,0.268236517818445,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-031,Aluva town 627975,0.3163363355198542,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-032,Aluva town 627975,0.26825172195741054,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-033,Aluva town 627975,0.39051522573328634,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-034,Aluva town 627975,0.4311664239108865,NEW,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,True
+AL975-035,Aluva town 627975,0.24075737510535525,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-036,Aluva town 627975,0.6199607689727591,VEG,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,False
+AL975-037,Aluva town 627975,0.07336790855185277,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-038,Aluva town 627975,0.30648439304350855,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-039,Aluva town 627975,0.6541802070345386,CLR,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL975-040,Aluva town 627975,0.5772044953418071,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL975-041,Aluva town 627975,0.366326084118226,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-042,Aluva town 627975,0.7272159312041366,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-043,Aluva town 627975,0.16014995411544442,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-044,Aluva town 627975,0.18243602895279082,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-045,Aluva town 627975,0.16488357497203646,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-046,Aluva town 627975,0.21366459035918325,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-047,Aluva town 627975,0.40744084561046606,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL975-048,Aluva town 627975,0.17014537350912776,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-049,Aluva town 627975,0.8134212748002162,CLR,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL975-050,Aluva town 627975,0.4864409671780765,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL975-051,Aluva town 627975,0.6582587174552221,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-052,Aluva town 627975,0.10793091426516528,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-053,Aluva town 627975,0.3298217789642858,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-054,Aluva town 627975,0.2903518445603302,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-055,Aluva town 627975,0.06919888442395215,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-056,Aluva town 627975,0.5924865431531847,VEG,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,False
+AL975-057,Aluva town 627975,0.47173993077883014,NEW,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,True
+AL975-058,Aluva town 627975,0.3910889450123326,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-059,Aluva town 627975,0.09668966974229742,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-060,Aluva town 627975,0.09767366752660944,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-061,Aluva town 627975,0.8005640760963361,CLR,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL975-062,Aluva town 627975,0.07935142108749248,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-063,Aluva town 627975,0.18009713047591155,NEW,DROP,Town group P1,plain,Aluva,DROP,12.5,True,True
+AL975-064,Aluva town 627975,0.6036461815513599,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL975-065,Aluva town 627975,0.05934693198850852,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-066,Aluva town 627975,0.5200215246396547,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL975-067,Aluva town 627975,0.18170360266899993,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-068,Aluva town 627975,0.06596752027830691,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-069,Aluva town 627975,0.6895073207749318,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-070,Aluva town 627975,0.3823231514612236,NEW,DROP,Town group P1,plain,Aluva,DROP,12.5,True,True
+AL975-071,Aluva town 627975,0.15598968666738583,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-072,Aluva town 627975,0.04456021227281365,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-073,Aluva town 627975,0.35571440913374125,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-074,Aluva town 627975,0.8193123950532524,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-075,Aluva town 627975,0.05449289886390733,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-076,Aluva town 627975,0.049423973334875804,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-077,Aluva town 627975,0.033711336919062605,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-078,Aluva town 627975,0.2109892723019541,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-079,Aluva town 627975,0.28229735241311626,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-080,Aluva town 627975,0.6827539023053102,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL975-081,Aluva town 627975,0.11629969723966585,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-082,Aluva town 627975,0.05208633567700549,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-083,Aluva town 627975,0.030647716022443573,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-084,Aluva town 627975,0.15692464559581804,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL975-085,Aluva town 627975,0.019107750059362317,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-001,Aluva town 803285,0.9998049453619005,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-002,Aluva town 803285,0.9951359744361907,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-003,Aluva town 803285,0.6051755286336008,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL285-004,Aluva town 803285,0.49856808412653897,NC,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,False
+AL285-005,Aluva town 803285,0.8960803845025089,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-006,Aluva town 803285,0.8986839353052766,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-007,Aluva town 803285,0.6639789739775132,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-008,Aluva town 803285,0.6720869233376555,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-009,Aluva town 803285,0.6078220853074516,NEW,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,True
+AL285-010,Aluva town 803285,0.5091202667281906,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL285-011,Aluva town 803285,0.2946311805081921,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-012,Aluva town 803285,0.8943963968229441,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-013,Aluva town 803285,0.47633892321306415,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL285-014,Aluva town 803285,0.23867276459225784,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-015,Aluva town 803285,0.08383907528676375,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-016,Aluva town 803285,0.2915303306423254,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-017,Aluva town 803285,0.5669477278185777,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL285-018,Aluva town 803285,0.2850350900869151,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-019,Aluva town 803285,0.36055196956599067,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-020,Aluva town 803285,0.2671894081315287,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-021,Aluva town 803285,0.1865142705206315,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-022,Aluva town 803285,0.2780316766616065,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-023,Aluva town 803285,0.32317523240373497,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-024,Aluva town 803285,0.08946402284510814,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-025,Aluva town 803285,0.4362277846858845,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL285-026,Aluva town 803285,0.2468417817237743,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-027,Aluva town 803285,0.1285550014607638,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-028,Aluva town 803285,0.6443393411928273,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL285-029,Aluva town 803285,0.4395531709525952,CLR,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,True
+AL285-030,Aluva town 803285,0.11029382609105216,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-031,Aluva town 803285,0.2575730182619738,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-032,Aluva town 803285,0.9913449463754243,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-033,Aluva town 803285,0.4081958569435031,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL285-034,Aluva town 803285,0.07546972948685758,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-035,Aluva town 803285,0.29677863274441924,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-036,Aluva town 803285,0.10648883691270701,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-037,Aluva town 803285,0.46765768976874145,NEW,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,True
+AL285-038,Aluva town 803285,0.24870592836497038,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-039,Aluva town 803285,0.5682852923444038,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL285-040,Aluva town 803285,0.25858852227462653,NC,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL285-041,Aluva town 803285,0.1454328664450931,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-042,Aluva town 803285,0.24831554827438537,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-043,Aluva town 803285,0.5547995618853353,CLR,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,True
+AL285-044,Aluva town 803285,0.4979566583429767,VEG,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,False
+AL285-045,Aluva town 803285,0.16363402568494717,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-046,Aluva town 803285,0.3858546355415982,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-047,Aluva town 803285,0.19427998260751436,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-048,Aluva town 803285,0.12115201803623218,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-049,Aluva town 803285,0.055552361812928275,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-050,Aluva town 803285,0.14093675475705675,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-051,Aluva town 803285,0.09069130028131189,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-052,Aluva town 803285,0.35663535922141015,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-053,Aluva town 803285,0.6257469479666944,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL285-054,Aluva town 803285,0.20578539018846526,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-055,Aluva town 803285,0.2645502125652787,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-056,Aluva town 803285,0.0837210591679643,VEG,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL285-057,Aluva town 803285,0.0651762785052141,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-058,Aluva town 803285,0.9876659331732695,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-059,Aluva town 803285,0.8750215740201777,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL285-060,Aluva town 803285,0.47188495269767583,CLR,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,True
+AL285-061,Aluva town 803285,0.10466341600840483,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-062,Aluva town 803285,0.028339405829042978,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-063,Aluva town 803285,0.0750117003456471,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-064,Aluva town 803285,0.16376193000422665,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL285-065,Aluva town 803285,0.21281863769079526,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-001,Aluva town 627976,0.9130063997449237,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL976-002,Aluva town 627976,0.8725644155931178,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL976-003,Aluva town 627976,0.6853553123592967,NEW,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL976-004,Aluva town 627976,0.49856205273982745,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL976-005,Aluva town 627976,0.9682516559498652,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL976-006,Aluva town 627976,0.6904696944924609,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL976-007,Aluva town 627976,0.33596306178166174,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-008,Aluva town 627976,0.6445292832182254,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL976-009,Aluva town 627976,0.3387093019859968,VEG,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL976-010,Aluva town 627976,0.8643869615455956,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL976-011,Aluva town 627976,0.5092913559940758,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL976-012,Aluva town 627976,0.2055417045901353,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-013,Aluva town 627976,0.7549371068047774,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL976-014,Aluva town 627976,0.7994436946657746,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL976-015,Aluva town 627976,0.5565701300906568,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL976-016,Aluva town 627976,0.8764455096644836,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL976-017,Aluva town 627976,0.22174965820461223,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-018,Aluva town 627976,0.4064837408655603,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL976-019,Aluva town 627976,0.5403843776175244,NEW,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,True
+AL976-020,Aluva town 627976,0.13272232510225765,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-021,Aluva town 627976,0.9518731468751738,NEW,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL976-022,Aluva town 627976,0.14006344049708358,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-023,Aluva town 627976,0.41692487484773216,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL976-024,Aluva town 627976,0.09386968866450228,NC,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL976-025,Aluva town 627976,0.41103203362019614,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL976-026,Aluva town 627976,0.9267973280775584,CLR,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL976-027,Aluva town 627976,0.3443319388486562,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-028,Aluva town 627976,0.15839866806792052,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-029,Aluva town 627976,0.1250083023920302,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-030,Aluva town 627976,0.32086377481341494,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-031,Aluva town 627976,0.02378526766909615,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-032,Aluva town 627976,0.9875686825939715,NEW,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL976-033,Aluva town 627976,0.08559606377327816,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-034,Aluva town 627976,0.264801685066285,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-035,Aluva town 627976,0.19904192757524244,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-036,Aluva town 627976,0.20190687777345503,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL976-037,Aluva town 627976,0.2644107529649969,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL286-001,Aluva town 803286,0.9857485019113522,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL286-002,Aluva town 803286,0.7882284508328387,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL286-003,Aluva town 803286,0.2596146893480235,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL286-004,Aluva town 803286,0.39589898076862556,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL286-005,Aluva town 803286,0.8186515549736341,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL286-006,Aluva town 803286,0.4521627015719935,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL286-007,Aluva town 803286,0.4671380148515542,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL286-008,Aluva town 803286,0.7138970710301178,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL286-009,Aluva town 803286,0.17097505353225584,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL286-010,Aluva town 803286,0.4646381657514414,NEW,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,True
+AL286-011,Aluva town 803286,0.6513333652331159,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL286-012,Aluva town 803286,0.5442933043505659,NEW,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,True
+AL286-013,Aluva town 803286,0.32114977830950936,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL286-014,Aluva town 803286,0.3892978936035331,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL286-015,Aluva town 803286,0.07904421393460086,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL286-016,Aluva town 803286,0.19559077477127648,VEG,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL286-017,Aluva town 803286,0.21689397740246175,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-001,Aluva town 627972,0.9862331014948182,CLR,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL972-002,Aluva town 627972,0.13575760558022065,NC,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL972-003,Aluva town 627972,0.21688727624656082,NC,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL972-004,Aluva town 627972,0.12004019108092019,NC,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL972-005,Aluva town 627972,0.7759245867948116,CLR,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL972-006,Aluva town 627972,0.6946283663079531,NEW,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL972-007,Aluva town 627972,0.35089843844488544,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-008,Aluva town 627972,0.2245618765987104,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-009,Aluva town 627972,0.09350020231020312,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-010,Aluva town 627972,0.5510481098034872,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL972-011,Aluva town 627972,0.20906769036968856,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-012,Aluva town 627972,0.38915009645443693,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-013,Aluva town 627972,0.5385148330373919,NEW,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,True
+AL972-014,Aluva town 627972,0.0682164646460522,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-015,Aluva town 627972,0.5595438943493345,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL972-016,Aluva town 627972,0.09506362250737689,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-017,Aluva town 627972,0.1696845120982106,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-018,Aluva town 627972,0.3946212902583203,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-019,Aluva town 627972,0.5735138135764871,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL972-020,Aluva town 627972,0.22699704751128766,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-021,Aluva town 627972,0.396387686990797,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-022,Aluva town 627972,0.5466385422025689,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL972-023,Aluva town 627972,0.27439456475366125,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-024,Aluva town 627972,0.04145184895094094,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-025,Aluva town 627972,0.05931815862307512,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-026,Aluva town 627972,0.051941156910011825,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL972-027,Aluva town 627972,0.027618752074459636,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-001,Aluva town 627971,0.8093700345218219,CLR,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL971-002,Aluva town 627971,0.5617513727583989,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL971-003,Aluva town 627971,0.7341327752251083,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL971-004,Aluva town 627971,0.5888887922057832,NEW,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,True
+AL971-005,Aluva town 627971,0.3051022280061626,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-006,Aluva town 627971,0.5022267337327733,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL971-007,Aluva town 627971,0.5008805357291133,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL971-008,Aluva town 627971,0.9458933640288764,NEW,TOP,Town group P1,plain,Aluva,TOP,3.5625,True,True
+AL971-009,Aluva town 627971,0.4195310451807259,,KEEP,Town group P1,plain,Aluva,KEEP,2.6,False,
+AL971-010,Aluva town 627971,0.43164994174111165,NEW,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,True
+AL971-011,Aluva town 627971,0.34749977889509603,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-012,Aluva town 627971,0.5293113526147765,NEW,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,True
+AL971-013,Aluva town 627971,0.5107981237793044,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL971-014,Aluva town 627971,0.17976346804762086,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-015,Aluva town 627971,0.5751931366453984,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL971-016,Aluva town 627971,0.5306402383563256,,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,False,
+AL971-017,Aluva town 627971,0.1371004531287964,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-018,Aluva town 627971,0.649770909328552,VEG,HIGH,Town group P1,plain,Aluva,HIGH,2.8333333333333335,True,False
+AL971-019,Aluva town 627971,0.8758130326422112,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL971-020,Aluva town 627971,0.983049226469834,,TOP,Town group P1,plain,Aluva,TOP,3.5625,False,
+AL971-021,Aluva town 627971,0.09102230275310368,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-022,Aluva town 627971,0.17321853697615858,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-023,Aluva town 627971,0.12026908986873643,NC,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL971-024,Aluva town 627971,0.2188161556581373,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-025,Aluva town 627971,0.3615458421180555,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-026,Aluva town 627971,0.13648522302081775,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-027,Aluva town 627971,0.4365352763197915,VEG,KEEP,Town group P1,plain,Aluva,KEEP,2.6,True,False
+AL971-028,Aluva town 627971,0.1531263112618697,NC,DROP,Town group P1,plain,Aluva,DROP,12.5,True,False
+AL971-029,Aluva town 627971,0.15825065736009977,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-030,Aluva town 627971,0.09228112302902478,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-031,Aluva town 627971,0.1818647710106101,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-032,Aluva town 627971,0.04540851613292522,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-033,Aluva town 627971,0.3301082973031881,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-034,Aluva town 627971,0.06639889281487027,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-035,Aluva town 627971,0.14724041368551338,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+AL971-036,Aluva town 627971,0.017933205328852533,,DROP,Town group P1,plain,Aluva,DROP,12.5,False,
+PA983-001,Paravur town 627983,0.5567762116364992,NEW,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA983-002,Paravur town 627983,0.31283901656900664,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-003,Paravur town 627983,0.22778683401318067,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-004,Paravur town 627983,0.2661517307230818,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-005,Paravur town 627983,0.24168000174880583,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-006,Paravur town 627983,0.9406276461975233,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA983-007,Paravur town 627983,0.1609258313312378,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-008,Paravur town 627983,0.30311337595706717,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-009,Paravur town 627983,0.39061639720917013,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-010,Paravur town 627983,0.6575658742496047,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA983-011,Paravur town 627983,0.38768772972312004,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-012,Paravur town 627983,0.22093543234775648,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-013,Paravur town 627983,0.5112221233503988,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA983-014,Paravur town 627983,0.6665372225210747,NEW,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA983-015,Paravur town 627983,0.2912884893944359,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-016,Paravur town 627983,0.24926428773225848,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-017,Paravur town 627983,0.8300309292363599,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA983-018,Paravur town 627983,0.5858259998681046,CLR,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA983-019,Paravur town 627983,0.1023615306395073,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-020,Paravur town 627983,0.2488139713378681,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-021,Paravur town 627983,0.2046284085107966,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-022,Paravur town 627983,0.13485683932992257,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-023,Paravur town 627983,0.07826664316653342,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-024,Paravur town 627983,0.10527741538477968,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-025,Paravur town 627983,0.13919678746397784,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-026,Paravur town 627983,0.11939931085051157,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-027,Paravur town 627983,0.25501213588449506,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-028,Paravur town 627983,0.1935560605258342,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-029,Paravur town 627983,0.13795457921262178,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-030,Paravur town 627983,0.20797112670618084,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-031,Paravur town 627983,0.06895203722246741,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-032,Paravur town 627983,0.9672267078079448,NEW,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA983-033,Paravur town 627983,0.2424536067837974,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-034,Paravur town 627983,0.335803396018236,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-035,Paravur town 627983,0.9214274018914406,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA983-036,Paravur town 627983,0.15806957295394178,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-037,Paravur town 627983,0.05841659251905756,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-038,Paravur town 627983,0.052098971209184115,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-039,Paravur town 627983,0.08890726149911528,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA983-040,Paravur town 627983,0.25417513986181917,NC,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,False
+PA983-041,Paravur town 627983,0.23890182601168217,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-001,Paravur town 627990,0.9734050624270644,NEW,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA990-002,Paravur town 627990,0.43679219291159543,,KEEP,Town group P2,plain,Paravur,KEEP,1.7,False,
+PA990-003,Paravur town 627990,0.5208123906412241,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA990-004,Paravur town 627990,0.13347958434815918,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-005,Paravur town 627990,0.34182286969925774,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-006,Paravur town 627990,0.9941945292477887,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA990-007,Paravur town 627990,0.14803608458352782,NC,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,False
+PA990-008,Paravur town 627990,0.29714432121498907,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-009,Paravur town 627990,0.8220298081740548,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA990-010,Paravur town 627990,0.6619100246478864,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA990-011,Paravur town 627990,0.31338309773388945,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-012,Paravur town 627990,0.3141660267980344,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-013,Paravur town 627990,0.6692946823739456,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA990-014,Paravur town 627990,0.20142505631003105,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-015,Paravur town 627990,0.5781152479492927,CLR,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA990-016,Paravur town 627990,0.9999024410530839,NEW,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA990-017,Paravur town 627990,0.13820027492519418,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-018,Paravur town 627990,0.9645296466159352,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA990-019,Paravur town 627990,0.15625700796332523,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-020,Paravur town 627990,0.2804127486200141,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-021,Paravur town 627990,0.4450909793178829,,KEEP,Town group P2,plain,Paravur,KEEP,1.7,False,
+PA990-022,Paravur town 627990,0.11051553332333773,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-023,Paravur town 627990,0.15529843640550367,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-024,Paravur town 627990,0.2543282583225849,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-025,Paravur town 627990,0.2396800760059028,NC,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,False
+PA990-026,Paravur town 627990,0.04960283428355129,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-027,Paravur town 627990,0.03954415382630436,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-028,Paravur town 627990,0.09150675358351583,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-029,Paravur town 627990,0.27554712589194486,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-030,Paravur town 627990,0.08732422921419011,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-031,Paravur town 627990,0.059879350599231454,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-032,Paravur town 627990,0.0314129446824537,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-033,Paravur town 627990,0.12776899429984576,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA990-034,Paravur town 627990,0.12224843073354397,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-001,Paravur town 627989,0.8105587694691138,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA989-002,Paravur town 627989,0.9999968509224757,NEW,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA989-003,Paravur town 627989,0.843547631088977,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA989-004,Paravur town 627989,0.9632013128619521,NEW,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA989-005,Paravur town 627989,0.965620611188531,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA989-006,Paravur town 627989,0.4410754493525716,,KEEP,Town group P2,plain,Paravur,KEEP,1.7,False,
+PA989-007,Paravur town 627989,0.36694403404856096,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-008,Paravur town 627989,0.5523877946905837,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA989-009,Paravur town 627989,0.5783412808225683,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA989-010,Paravur town 627989,0.7527562109958946,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA989-011,Paravur town 627989,0.5562169908300122,NC,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,False
+PA989-012,Paravur town 627989,0.4409103924661891,NEW,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,True
+PA989-013,Paravur town 627989,0.5836069979119146,CLR,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA989-014,Paravur town 627989,0.8085525040866458,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA989-015,Paravur town 627989,0.25761336793239,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-016,Paravur town 627989,0.42505226678196134,CLR,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,True
+PA989-017,Paravur town 627989,0.24706884250918557,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-018,Paravur town 627989,0.2982353674710743,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-019,Paravur town 627989,0.5477516279869172,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA989-020,Paravur town 627989,0.4562581942007108,CLR,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,True
+PA989-021,Paravur town 627989,0.19817293367383915,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-022,Paravur town 627989,0.13218709004192952,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-023,Paravur town 627989,0.9598266853234434,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA989-024,Paravur town 627989,0.23142478407807915,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-025,Paravur town 627989,0.2563938921406908,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-026,Paravur town 627989,0.07485112686978967,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-027,Paravur town 627989,0.100097879494898,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-028,Paravur town 627989,0.22392830726204113,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-029,Paravur town 627989,0.18448741934999283,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-030,Paravur town 627989,0.299028368840195,VEG,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,False
+PA989-031,Paravur town 627989,0.07113530046135762,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-032,Paravur town 627989,0.05821048510981295,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-033,Paravur town 627989,0.6700316152482929,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA989-034,Paravur town 627989,0.3356715863621473,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-035,Paravur town 627989,0.09195318703855061,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-036,Paravur town 627989,0.09371358663581839,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-037,Paravur town 627989,0.1303542333768817,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-038,Paravur town 627989,0.4145059536922053,CLR,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,True
+PA989-039,Paravur town 627989,0.08597874361807795,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-040,Paravur town 627989,0.42368613769345725,NEW,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,True
+PA989-041,Paravur town 627989,0.6566764033760382,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA989-042,Paravur town 627989,0.5773151735057097,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA989-043,Paravur town 627989,0.10338182523298345,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-044,Paravur town 627989,0.22188767873365567,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-045,Paravur town 627989,0.7725941132912248,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA989-046,Paravur town 627989,0.6603920913636623,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA989-047,Paravur town 627989,0.12663818303027533,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-048,Paravur town 627989,0.027365787965149314,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-049,Paravur town 627989,0.17315739803819288,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-050,Paravur town 627989,0.21668440453686325,NEW,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,True
+PA989-051,Paravur town 627989,0.09701563134700837,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-052,Paravur town 627989,0.10143686529446702,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-053,Paravur town 627989,0.9719182725620548,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA989-054,Paravur town 627989,0.4032820721171768,NEW,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,True
+PA989-055,Paravur town 627989,0.028205323125575284,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-056,Paravur town 627989,0.5383831639536509,NEW,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA989-057,Paravur town 627989,0.17698600790859192,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-058,Paravur town 627989,0.03316732967139132,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-059,Paravur town 627989,0.07933709941092545,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA989-060,Paravur town 627989,0.057166245211454,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-001,Paravur town 627987,0.5006582990815978,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA987-002,Paravur town 627987,0.5666682921152737,CLR,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA987-003,Paravur town 627987,0.7445371650472706,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA987-004,Paravur town 627987,0.5469281159172223,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA987-005,Paravur town 627987,0.5640402538368041,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA987-006,Paravur town 627987,0.3358092673292592,NEW,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,True
+PA987-007,Paravur town 627987,0.23952085441977605,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-008,Paravur town 627987,0.7038578853990052,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA987-009,Paravur town 627987,0.44925748209022115,,KEEP,Town group P2,plain,Paravur,KEEP,1.7,False,
+PA987-010,Paravur town 627987,0.40651100496878567,,KEEP,Town group P2,plain,Paravur,KEEP,1.7,False,
+PA987-011,Paravur town 627987,0.2918275957416241,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-012,Paravur town 627987,0.5376598014479029,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA987-013,Paravur town 627987,0.45440107682288783,,KEEP,Town group P2,plain,Paravur,KEEP,1.7,False,
+PA987-014,Paravur town 627987,0.6989011593728358,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA987-015,Paravur town 627987,0.5430400168722126,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA987-016,Paravur town 627987,0.2570268587598247,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-017,Paravur town 627987,0.2813886323171088,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-018,Paravur town 627987,0.4761103874468751,NEW,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,True
+PA987-019,Paravur town 627987,0.2429655173989959,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-020,Paravur town 627987,0.14547469618664263,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-021,Paravur town 627987,0.10369447655646637,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-022,Paravur town 627987,0.1941169700006785,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-023,Paravur town 627987,0.20240144799759652,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-024,Paravur town 627987,0.07866158366566132,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-025,Paravur town 627987,0.13124942808340084,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-026,Paravur town 627987,0.3740090859164414,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-027,Paravur town 627987,0.09502358712066679,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-028,Paravur town 627987,0.048252043883419124,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-029,Paravur town 627987,0.08849236544390474,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-030,Paravur town 627987,0.07860179837249719,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-031,Paravur town 627987,0.09793643472472284,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-032,Paravur town 627987,0.09045527970207902,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA987-033,Paravur town 627987,0.5379988180174629,NEW,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA988-001,Paravur town 627988,0.8054816134410482,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA988-002,Paravur town 627988,0.961734648967694,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA988-003,Paravur town 627988,0.8354918240572113,CLR,TOP,Town group P2,plain,Paravur,TOP,2.25,True,True
+PA988-004,Paravur town 627988,0.6390193349070403,CLR,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA988-005,Paravur town 627988,0.9848909868797493,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA988-006,Paravur town 627988,0.584576203000811,,HIGH,Town group P2,plain,Paravur,HIGH,2.0,False,
+PA988-007,Paravur town 627988,0.39917138167470984,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-008,Paravur town 627988,0.09878246829332814,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-009,Paravur town 627988,0.2886047182216603,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-010,Paravur town 627988,0.14281443345837364,NEW,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,True
+PA988-011,Paravur town 627988,0.3052373960192889,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-012,Paravur town 627988,0.528675703039334,NEW,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA988-013,Paravur town 627988,0.32825392814717674,NEW,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,True
+PA988-014,Paravur town 627988,0.300072455832729,CLR,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,True
+PA988-015,Paravur town 627988,0.6389000642079331,CLR,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA988-016,Paravur town 627988,0.7692493420552465,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA988-017,Paravur town 627988,0.8283673484347699,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA988-018,Paravur town 627988,0.2376530447360279,CLR,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,True
+PA988-019,Paravur town 627988,0.4735113720410914,CLR,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,True
+PA988-020,Paravur town 627988,0.2022041670505773,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-021,Paravur town 627988,0.33193371454676085,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-022,Paravur town 627988,0.8175405353135459,,TOP,Town group P2,plain,Paravur,TOP,2.25,False,
+PA988-023,Paravur town 627988,0.29899628550928015,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-024,Paravur town 627988,0.342087207244731,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-025,Paravur town 627988,0.069194729886984,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-026,Paravur town 627988,0.3572864142425577,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-027,Paravur town 627988,0.07214063456186169,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-028,Paravur town 627988,0.06782589644488075,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA988-029,Paravur town 627988,0.27773335755093786,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-001,Paravur town 803287,0.34505175321950143,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-002,Paravur town 803287,0.4866288346626285,NC,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,False
+PA287-003,Paravur town 803287,0.3595100355168213,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-004,Paravur town 803287,0.4174022733338905,NEW,KEEP,Town group P2,plain,Paravur,KEEP,1.7,True,True
+PA287-005,Paravur town 803287,0.25746981235586863,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-006,Paravur town 803287,0.08390449680033261,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-007,Paravur town 803287,0.08685176918807097,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-008,Paravur town 803287,0.13171473426195995,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-009,Paravur town 803287,0.4895451760894885,,KEEP,Town group P2,plain,Paravur,KEEP,1.7,False,
+PA287-010,Paravur town 803287,0.05534722907850645,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-011,Paravur town 803287,0.1957919781724095,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-012,Paravur town 803287,0.26777159229190345,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-013,Paravur town 803287,0.12488688478060295,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-014,Paravur town 803287,0.11099245270158213,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-015,Paravur town 803287,0.24597498988599265,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-016,Paravur town 803287,0.02104142606190257,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-017,Paravur town 803287,0.04320359440631257,NC,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,False
+PA287-018,Paravur town 803287,0.07005025128496506,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-019,Paravur town 803287,0.07168419512280282,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-020,Paravur town 803287,0.049088935468533816,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-021,Paravur town 803287,0.5727525794584114,NEW,HIGH,Town group P2,plain,Paravur,HIGH,2.0,True,True
+PA287-022,Paravur town 803287,0.01420209503443351,NC,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,True,False
+PA287-023,Paravur town 803287,0.02204438287348418,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-024,Paravur town 803287,0.02590192315622342,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-025,Paravur town 803287,0.01382886809710519,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+PA287-026,Paravur town 803287,0.08417934226185163,,DROP,Town group P2,plain,Paravur,DROP,12.166666666666666,False,
+KA017-001,Kanayannur town 628017,0.9974202391566481,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA017-002,Kanayannur town 628017,0.3265129955009256,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA017-003,Kanayannur town 628017,0.6367811604511031,CLR,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA017-004,Kanayannur town 628017,0.5401958822916451,NEW,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA017-005,Kanayannur town 628017,0.5750383660727757,CLR,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA017-006,Kanayannur town 628017,0.49702909841718823,NC,KEEP,Town group P3,plain,Kanayannur,KEEP,1.0,True,False
+KA289-001,Kanayannur town 803289,0.9999965398050615,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA289-002,Kanayannur town 803289,0.9981278172723437,CLR,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA289-003,Kanayannur town 803289,0.9958792136430182,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA289-004,Kanayannur town 803289,0.9038952370339915,NEW,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA289-005,Kanayannur town 803289,0.8610594191888234,CLR,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA289-006,Kanayannur town 803289,0.997713598356414,CLR,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA289-007,Kanayannur town 803289,0.5705532603255808,NEW,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA289-008,Kanayannur town 803289,0.9760354330034641,CLR,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA289-009,Kanayannur town 803289,0.9965637582184288,NEW,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA289-010,Kanayannur town 803289,0.35284489663260904,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA289-011,Kanayannur town 803289,0.7432393061353493,CLR,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA289-012,Kanayannur town 803289,0.4220727697927684,NEW,KEEP,Town group P3,plain,Kanayannur,KEEP,1.0,True,True
+KA289-013,Kanayannur town 803289,0.6326643492454097,CLR,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA289-014,Kanayannur town 803289,0.9083937842659418,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA289-015,Kanayannur town 803289,0.07034664951618584,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KA289-016,Kanayannur town 803289,0.3645393475670333,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KA289-017,Kanayannur town 803289,0.21383285372857716,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA289-018,Kanayannur town 803289,0.6947477023744032,NEW,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA289-019,Kanayannur town 803289,0.9897782377898329,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA289-020,Kanayannur town 803289,0.06324556485442724,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA289-021,Kanayannur town 803289,0.040633988827187086,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA289-022,Kanayannur town 803289,0.5546268234119243,NEW,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA016-001,Kanayannur town 628016,0.9741703457410363,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA016-002,Kanayannur town 628016,0.9625692653925011,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA016-003,Kanayannur town 628016,0.6209544478712619,NEW,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA016-004,Kanayannur town 628016,0.7529997392022973,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA016-005,Kanayannur town 628016,0.8914308171568269,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA016-006,Kanayannur town 628016,0.6829981498295995,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA016-007,Kanayannur town 628016,0.46525274972809894,NEW,KEEP,Town group P3,plain,Kanayannur,KEEP,1.0,True,True
+KA016-008,Kanayannur town 628016,0.6389334405549317,NEW,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA016-009,Kanayannur town 628016,0.7128956558777236,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA016-010,Kanayannur town 628016,0.07058434322685424,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KA016-011,Kanayannur town 628016,0.0637154458672626,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KA290-001,Kanayannur town 803290,0.35122841874685645,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KA290-002,Kanayannur town 803290,0.5499571831207042,NEW,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA290-003,Kanayannur town 803290,0.9355017678205709,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA290-004,Kanayannur town 803290,0.15069168346779213,CLR,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,True
+KA290-005,Kanayannur town 803290,0.15797303323363962,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KA290-006,Kanayannur town 803290,0.3492297592214676,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA008-001,Kanayannur town 628008,0.8317994979791014,CLR,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA008-002,Kanayannur town 628008,0.8843938289520313,NEW,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA008-003,Kanayannur town 628008,0.9776235036772232,CLR,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA008-004,Kanayannur town 628008,0.48493156508773133,NEW,KEEP,Town group P3,plain,Kanayannur,KEEP,1.0,True,True
+KA008-005,Kanayannur town 628008,0.5653412518355856,NEW,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA008-006,Kanayannur town 628008,0.7426335382532961,CLR,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA008-007,Kanayannur town 628008,0.6275036723088736,NEW,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,True,True
+KA008-008,Kanayannur town 628008,0.20919420433317357,CLR,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,True
+KA008-009,Kanayannur town 628008,0.1420226763990096,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA008-010,Kanayannur town 628008,0.8847605310081041,CLR,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA008-011,Kanayannur town 628008,0.29305869788555766,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KA008-012,Kanayannur town 628008,0.3681832664574173,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KA008-013,Kanayannur town 628008,0.7970621463904051,NEW,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA008-014,Kanayannur town 628008,0.1328106625227726,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA008-015,Kanayannur town 628008,0.24143104110656288,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA008-016,Kanayannur town 628008,0.050695439410989175,,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,False,
+KA015-001,Kanayannur town 628015,0.9619517184630199,NEW,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA015-002,Kanayannur town 628015,0.836780452387683,NEW,TOP,Town group P3,plain,Kanayannur,TOP,1.875,True,True
+KA015-003,Kanayannur town 628015,0.5012325710486282,UNSURE,HIGH,Town group P3,plain,Kanayannur,HIGH,1.0,False,False
+KA015-004,Kanayannur town 628015,0.6880684722214261,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA015-005,Kanayannur town 628015,0.17566509606875766,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KA015-006,Kanayannur town 628015,0.9959881770342169,,TOP,Town group P3,plain,Kanayannur,TOP,1.875,False,
+KA015-007,Kanayannur town 628015,0.4823619416850078,NEW,KEEP,Town group P3,plain,Kanayannur,KEEP,1.0,True,True
+KA015-008,Kanayannur town 628015,0.062450698487740305,NC,DROP,Town group P3,plain,Kanayannur,DROP,1.8333333333333333,True,False
+KU956-001,Kunnathunad town 627956,0.6979827953710598,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU956-002,Kunnathunad town 627956,0.44095567312446177,VEG,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,True,False
+KU956-003,Kunnathunad town 627956,0.4783504305552437,,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,False,
+KU956-004,Kunnathunad town 627956,0.9283255067416833,CLR,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,True
+KU956-005,Kunnathunad town 627956,0.8544523306616493,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU956-006,Kunnathunad town 627956,0.6576154494427987,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU956-007,Kunnathunad town 627956,0.3677081810907061,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-008,Kunnathunad town 627956,0.3960783172040388,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-009,Kunnathunad town 627956,0.19194514030962742,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-010,Kunnathunad town 627956,0.9958805411639039,CLR,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,True
+KU956-011,Kunnathunad town 627956,0.3485828145205817,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-012,Kunnathunad town 627956,0.5277662705217575,VEG,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,False
+KU956-013,Kunnathunad town 627956,0.13739129609069986,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-014,Kunnathunad town 627956,0.704398064175597,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU956-015,Kunnathunad town 627956,0.6068705098052916,CLR,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU956-016,Kunnathunad town 627956,0.30425810090039246,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-017,Kunnathunad town 627956,0.32442871711831295,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-018,Kunnathunad town 627956,0.3636125454238441,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-019,Kunnathunad town 627956,0.9591547695868408,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU956-020,Kunnathunad town 627956,0.4895718451534098,NC,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,True,False
+KU956-021,Kunnathunad town 627956,0.08324177259575433,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-022,Kunnathunad town 627956,0.8295870768817485,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU956-023,Kunnathunad town 627956,0.5879286307028455,CLR,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU956-024,Kunnathunad town 627956,0.6668314376113299,CLR,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,True
+KU956-025,Kunnathunad town 627956,0.16565683191784597,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-026,Kunnathunad town 627956,0.4275332138480251,VEG,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,True,False
+KU956-027,Kunnathunad town 627956,0.27714922236592743,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-028,Kunnathunad town 627956,0.8137710771570611,VEG,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,False
+KU956-029,Kunnathunad town 627956,0.16402539468059024,NC,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,False
+KU956-030,Kunnathunad town 627956,0.06383904926891765,NC,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,False
+KU956-031,Kunnathunad town 627956,0.04466497809145148,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-032,Kunnathunad town 627956,0.10079005837523274,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-033,Kunnathunad town 627956,0.8525730928629738,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU956-034,Kunnathunad town 627956,0.35255415284480224,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-035,Kunnathunad town 627956,0.06810853482328443,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU956-036,Kunnathunad town 627956,0.10898405101735847,NC,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,False
+KU956-037,Kunnathunad town 627956,0.1347236933742151,NC,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,False
+KU956-038,Kunnathunad town 627956,0.023048188357761516,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-001,Kunnathunad town 627960,0.6059287377085847,,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,False,
+KU960-002,Kunnathunad town 627960,0.9999981899483636,NEW,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,True
+KU960-003,Kunnathunad town 627960,0.3796186308089699,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-004,Kunnathunad town 627960,0.735758756852317,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-005,Kunnathunad town 627960,0.8697944479718572,CLR,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,True
+KU960-006,Kunnathunad town 627960,0.46072145052824864,,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,False,
+KU960-007,Kunnathunad town 627960,0.7857453999265213,VEG,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,False
+KU960-008,Kunnathunad town 627960,0.5294232928649523,NEW,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU960-009,Kunnathunad town 627960,0.7746635154646592,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-010,Kunnathunad town 627960,0.855009404532083,CLR,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,True
+KU960-011,Kunnathunad town 627960,0.8159010244193734,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-012,Kunnathunad town 627960,0.5750830999333775,,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,False,
+KU960-013,Kunnathunad town 627960,0.7213190540811641,VEG,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,False
+KU960-014,Kunnathunad town 627960,0.6412582621547728,CLR,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU960-015,Kunnathunad town 627960,0.9985563301191838,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-016,Kunnathunad town 627960,0.5767116973287262,NEW,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU960-017,Kunnathunad town 627960,0.7686932058651902,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-018,Kunnathunad town 627960,0.6456202884947512,CLR,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU960-019,Kunnathunad town 627960,0.9259206075004469,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-020,Kunnathunad town 627960,0.3432032391493162,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-021,Kunnathunad town 627960,0.4275514431744252,CLR,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,True,True
+KU960-022,Kunnathunad town 627960,0.39900666008873786,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-023,Kunnathunad town 627960,0.5538865607059531,,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,False,
+KU960-024,Kunnathunad town 627960,0.6551280471738686,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-025,Kunnathunad town 627960,0.3104515831896672,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-026,Kunnathunad town 627960,0.6338722743413514,,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,False,
+KU960-027,Kunnathunad town 627960,0.40211543019824775,NEW,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,True,True
+KU960-028,Kunnathunad town 627960,0.769565023351873,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-029,Kunnathunad town 627960,0.37998020519798203,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-030,Kunnathunad town 627960,0.2053871426804612,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-031,Kunnathunad town 627960,0.24579709917475337,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-032,Kunnathunad town 627960,0.6539116357178778,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-033,Kunnathunad town 627960,0.9058698138001152,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-034,Kunnathunad town 627960,0.8361913742525847,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-035,Kunnathunad town 627960,0.2151530782147567,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-036,Kunnathunad town 627960,0.28900335046822584,NC,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,False
+KU960-037,Kunnathunad town 627960,0.6017505713019204,CLR,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU960-038,Kunnathunad town 627960,0.7854871667917003,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-039,Kunnathunad town 627960,0.16986632622114128,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-040,Kunnathunad town 627960,0.9547235715073124,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU960-041,Kunnathunad town 627960,0.2380719983225025,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-042,Kunnathunad town 627960,0.04537296706105664,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-043,Kunnathunad town 627960,0.19007608724880706,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-044,Kunnathunad town 627960,0.5093291160576063,,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,False,
+KU960-045,Kunnathunad town 627960,0.5095916135255256,NEW,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU960-046,Kunnathunad town 627960,0.22152335944784352,NC,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,False
+KU960-047,Kunnathunad town 627960,0.2368363210529595,NC,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,False
+KU960-048,Kunnathunad town 627960,0.11358127469703229,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-049,Kunnathunad town 627960,0.045575785054005245,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-050,Kunnathunad town 627960,0.4075907926315943,CLR,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,True,True
+KU960-051,Kunnathunad town 627960,0.25058743938690337,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-052,Kunnathunad town 627960,0.2002184976425057,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU960-053,Kunnathunad town 627960,0.42169758547248937,NEW,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,True,True
+KU284-001,Kunnathunad town 803284,0.8969815493099984,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU284-002,Kunnathunad town 803284,0.9988601093563678,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU284-003,Kunnathunad town 803284,0.7274418834875228,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU284-004,Kunnathunad town 803284,0.9766149684439759,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU284-005,Kunnathunad town 803284,0.3301742796217427,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-006,Kunnathunad town 803284,0.2358197130721794,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-007,Kunnathunad town 803284,0.8359143417738855,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU284-008,Kunnathunad town 803284,0.5462039186374269,CLR,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU284-009,Kunnathunad town 803284,0.23406705302972586,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-010,Kunnathunad town 803284,0.7470772154478579,CLR,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,True,True
+KU284-011,Kunnathunad town 803284,0.15526208224422175,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-012,Kunnathunad town 803284,0.6418922023147879,,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,False,
+KU284-013,Kunnathunad town 803284,0.0750962522167517,CLR,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,True
+KU284-014,Kunnathunad town 803284,0.026779366140707247,NEW,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,True
+KU284-015,Kunnathunad town 803284,0.25771886921851567,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-016,Kunnathunad town 803284,0.20235481589088664,VEG,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,False
+KU284-017,Kunnathunad town 803284,0.13215918580132902,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-018,Kunnathunad town 803284,0.11766645301970612,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-019,Kunnathunad town 803284,0.10793171136127516,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-020,Kunnathunad town 803284,0.08345214103481081,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-021,Kunnathunad town 803284,0.11560157659030924,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-022,Kunnathunad town 803284,0.03698359456264539,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-023,Kunnathunad town 803284,0.1271746446701491,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-024,Kunnathunad town 803284,0.06363790974173722,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-025,Kunnathunad town 803284,0.05162497690869445,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU284-026,Kunnathunad town 803284,0.021775948970298865,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU958-001,Kunnathunad town 627958,0.9487480232032924,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU958-002,Kunnathunad town 627958,0.9315300211547012,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU958-003,Kunnathunad town 627958,0.5756568823679222,,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,False,
+KU958-004,Kunnathunad town 627958,0.17635151059437892,NC,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,True,False
+KU958-005,Kunnathunad town 627958,0.3015396762214776,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU958-006,Kunnathunad town 627958,0.45341103232031205,,KEEP,Town group P4,plain,Kunnathunad,KEEP,1.3,False,
+KU958-007,Kunnathunad town 627958,0.606815806777454,NEW,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,True
+KU958-008,Kunnathunad town 627958,0.628235498892887,VEG,HIGH,Town group P4,plain,Kunnathunad,HIGH,1.5833333333333333,True,False
+KU958-009,Kunnathunad town 627958,0.15831968476158625,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU958-010,Kunnathunad town 627958,0.6598146159169243,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU958-011,Kunnathunad town 627958,0.7534935956488342,,TOP,Town group P4,plain,Kunnathunad,TOP,3.0625,False,
+KU958-012,Kunnathunad town 627958,0.06209650153593398,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KU958-013,Kunnathunad town 627958,0.1486910111464545,,DROP,Town group P4,plain,Kunnathunad,DROP,5.583333333333333,False,
+KO001-001,Kochi town 628001,0.4425509537818156,NEW,KEEP,Town group P4,plain,Kochi,KEEP,1.3,True,True
+KO001-002,Kochi town 628001,0.432889545499449,NEW,KEEP,Town group P4,plain,Kochi,KEEP,1.3,True,True
+KO001-003,Kochi town 628001,0.09019638619174762,CLR,DROP,Town group P4,plain,Kochi,DROP,5.583333333333333,True,True
+KO999-001,Kochi town 627999,0.9261613777020414,,TOP,Town group P4,plain,Kochi,TOP,3.0625,False,
+KO999-002,Kochi town 627999,0.9913597567728494,,TOP,Town group P4,plain,Kochi,TOP,3.0625,False,
+KO999-003,Kochi town 627999,0.9998082894181054,CLR,TOP,Town group P4,plain,Kochi,TOP,3.0625,True,True
+KO999-004,Kochi town 627999,0.6792987104977859,CLR,TOP,Town group P4,plain,Kochi,TOP,3.0625,True,True
+KO999-005,Kochi town 627999,0.9278434365669218,CLR,TOP,Town group P4,plain,Kochi,TOP,3.0625,True,True
+KO999-006,Kochi town 627999,0.9773827919611818,CLR,TOP,Town group P4,plain,Kochi,TOP,3.0625,True,True
+KO999-007,Kochi town 627999,0.9960790193175151,,TOP,Town group P4,plain,Kochi,TOP,3.0625,False,
+KO999-008,Kochi town 627999,0.34099092541458276,,DROP,Town group P4,plain,Kochi,DROP,5.583333333333333,False,
+KO999-009,Kochi town 627999,0.9989786439139017,CLR,TOP,Town group P4,plain,Kochi,TOP,3.0625,True,True
+KO999-010,Kochi town 627999,0.8778773275227797,CLR,TOP,Town group P4,plain,Kochi,TOP,3.0625,True,True
+KO999-011,Kochi town 627999,0.03912679140894046,,DROP,Town group P4,plain,Kochi,DROP,5.583333333333333,False,
+KO999-012,Kochi town 627999,0.7163919051898576,,TOP,Town group P4,plain,Kochi,TOP,3.0625,False,
+KO999-013,Kochi town 627999,0.21204244155968163,,DROP,Town group P4,plain,Kochi,DROP,5.583333333333333,False,
+KO999-014,Kochi town 627999,0.4134977335605336,NEW,KEEP,Town group P4,plain,Kochi,KEEP,1.3,True,True
+KO999-015,Kochi town 627999,0.3144966145502108,,DROP,Town group P4,plain,Kochi,DROP,5.583333333333333,False,
+ALU973-001,Aluva town 627973,0.6249137430470078,,HIGH,Group T1,plain,Aluva,HIGH,2.0,False,
+ALU973-002,Aluva town 627973,0.46378089229414693,NEW,KEEP,Group T1,plain,Aluva,KEEP,1.5,True,True
+ALU973-003,Aluva town 627973,0.7836344814763585,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU973-004,Aluva town 627973,0.21624344853901223,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU973-005,Aluva town 627973,0.1774657537202579,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU973-006,Aluva town 627973,0.26540344624376133,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU973-007,Aluva town 627973,0.11138228490905976,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU973-008,Aluva town 627973,0.6266456504811947,,HIGH,Group T1,plain,Aluva,HIGH,2.0,False,
+ALU973-009,Aluva town 627973,0.09482161697976187,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU974-001,Aluva town 627974,0.9769910754732916,CLR,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,True
+ALU974-002,Aluva town 627974,0.956940823038417,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU974-003,Aluva town 627974,0.9335478214165062,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU974-004,Aluva town 627974,0.5310210979373962,CLR,HIGH,Group T1,plain,Aluva,HIGH,2.0,True,True
+ALU974-005,Aluva town 627974,0.005784031776521768,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU974-006,Aluva town 627974,0.138816162195697,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU974-007,Aluva town 627974,0.879000358553034,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU974-008,Aluva town 627974,0.000806035660564347,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU974-009,Aluva town 627974,0.13558076531052896,NC,DROP,Group T1,plain,Aluva,DROP,8.75,True,False
+ALU974-010,Aluva town 627974,0.7968340077703239,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU974-011,Aluva town 627974,0.4629163341401241,,KEEP,Group T1,plain,Aluva,KEEP,1.5,False,
+ALU974-012,Aluva town 627974,0.4964967776839115,CLR,KEEP,Group T1,plain,Aluva,KEEP,1.5,True,True
+ALU974-013,Aluva town 627974,0.23704721260660966,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU974-014,Aluva town 627974,0.10198399203202371,NC,DROP,Group T1,plain,Aluva,DROP,8.75,True,False
+ALU974-015,Aluva town 627974,0.36478346112690524,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU974-016,Aluva town 627974,0.091350908200341,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU974-017,Aluva town 627974,0.2561123925369367,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU974-018,Aluva town 627974,0.09571670124792682,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU974-019,Aluva town 627974,0.8048148263057752,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU974-020,Aluva town 627974,0.18655740028415724,NEW,DROP,Group T1,plain,Aluva,DROP,8.75,True,True
+ALU974-021,Aluva town 627974,0.10623893402484023,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-001,Aluva town 627977,0.8988701973112398,CLR,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,True
+ALU977-002,Aluva town 627977,0.2681071941955731,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-003,Aluva town 627977,0.15786726508425186,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-004,Aluva town 627977,0.7357239748361397,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU977-005,Aluva town 627977,0.3611402246128324,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-006,Aluva town 627977,0.6968395550104761,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU977-007,Aluva town 627977,0.22037210354317957,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-008,Aluva town 627977,0.4257326749907025,NC,KEEP,Group T1,plain,Aluva,KEEP,1.5,True,False
+ALU977-009,Aluva town 627977,0.6429112012234098,,HIGH,Group T1,plain,Aluva,HIGH,2.0,False,
+ALU977-010,Aluva town 627977,0.38293799161524616,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-011,Aluva town 627977,0.148424452477381,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-012,Aluva town 627977,0.10523704726208583,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-013,Aluva town 627977,0.3980775189287634,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-014,Aluva town 627977,0.2591062420521531,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU977-015,Aluva town 627977,0.7513242533030754,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU977-016,Aluva town 627977,0.10095302342762966,NC,DROP,Group T1,plain,Aluva,DROP,8.75,True,False
+ALU978-001,Aluva town 627978,0.5693598863831559,VEG,HIGH,Group T1,plain,Aluva,HIGH,2.0,True,False
+ALU978-002,Aluva town 627978,0.9422803182910148,CLR,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,True
+ALU978-003,Aluva town 627978,0.26163153282169693,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU978-004,Aluva town 627978,0.1771248548940206,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU978-005,Aluva town 627978,0.30400476852644737,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU978-006,Aluva town 627978,0.5176108071479433,VEG,HIGH,Group T1,plain,Aluva,HIGH,2.0,True,False
+ALU978-007,Aluva town 627978,0.26898331946754783,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU978-008,Aluva town 627978,0.11744747839357375,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU978-009,Aluva town 627978,0.5889638781314003,NC,HIGH,Group T1,plain,Aluva,HIGH,2.0,True,False
+ALU978-010,Aluva town 627978,0.07734141246766395,NC,DROP,Group T1,plain,Aluva,DROP,8.75,True,False
+ALU978-011,Aluva town 627978,0.24239676462322265,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU978-012,Aluva town 627978,0.021816947268151494,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU978-013,Aluva town 627978,0.6477074584747757,,HIGH,Group T1,plain,Aluva,HIGH,2.0,False,
+ALU979-001,Aluva town 627979,0.99999686928717,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-002,Aluva town 627979,0.9702492142579006,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-003,Aluva town 627979,0.7840878957208464,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-004,Aluva town 627979,0.6796513086400491,VEG,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,False
+ALU979-005,Aluva town 627979,0.9627879860873041,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-006,Aluva town 627979,0.4638877546839257,NEW,KEEP,Group T1,plain,Aluva,KEEP,1.5,True,True
+ALU979-007,Aluva town 627979,0.3306481139597349,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-008,Aluva town 627979,0.903880520907047,CLR,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,True
+ALU979-009,Aluva town 627979,0.9221149331493553,CLR,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,True
+ALU979-010,Aluva town 627979,0.21080832605078442,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-011,Aluva town 627979,0.5972385804092373,CLR,HIGH,Group T1,plain,Aluva,HIGH,2.0,True,True
+ALU979-012,Aluva town 627979,0.9560647701793669,CLR,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,True
+ALU979-013,Aluva town 627979,0.5623186501580105,,HIGH,Group T1,plain,Aluva,HIGH,2.0,False,
+ALU979-014,Aluva town 627979,0.6158062419000913,CLR,HIGH,Group T1,plain,Aluva,HIGH,2.0,True,True
+ALU979-015,Aluva town 627979,0.9119161665233022,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-016,Aluva town 627979,0.7297203336425575,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-017,Aluva town 627979,0.7041931572192766,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-018,Aluva town 627979,0.7704748518230166,VEG,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,False
+ALU979-019,Aluva town 627979,0.7863368708089494,CLR,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,True
+ALU979-020,Aluva town 627979,0.9962003196860405,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-021,Aluva town 627979,0.7780572652458186,VEG,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,False
+ALU979-022,Aluva town 627979,0.4529559660782733,NC,KEEP,Group T1,plain,Aluva,KEEP,1.5,True,False
+ALU979-023,Aluva town 627979,0.5933686136874753,,HIGH,Group T1,plain,Aluva,HIGH,2.0,False,
+ALU979-024,Aluva town 627979,0.42734602282956724,VEG,KEEP,Group T1,plain,Aluva,KEEP,1.5,True,False
+ALU979-025,Aluva town 627979,0.923015776199042,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-026,Aluva town 627979,0.8380095740501587,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-027,Aluva town 627979,0.635972279301827,,HIGH,Group T1,plain,Aluva,HIGH,2.0,False,
+ALU979-028,Aluva town 627979,0.14353269019443274,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-029,Aluva town 627979,0.7949782174724535,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-030,Aluva town 627979,0.43330259678932753,,KEEP,Group T1,plain,Aluva,KEEP,1.5,False,
+ALU979-031,Aluva town 627979,0.23799658836030124,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-032,Aluva town 627979,0.8264635772629433,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-033,Aluva town 627979,0.41430382434768587,VEG,KEEP,Group T1,plain,Aluva,KEEP,1.5,True,False
+ALU979-034,Aluva town 627979,0.14596887570023206,VEG,DROP,Group T1,plain,Aluva,DROP,8.75,True,False
+ALU979-035,Aluva town 627979,0.7751638993809932,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-036,Aluva town 627979,0.13522940367462608,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-037,Aluva town 627979,0.4384169606157653,CLR,KEEP,Group T1,plain,Aluva,KEEP,1.5,True,True
+ALU979-038,Aluva town 627979,0.9263983483957613,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-039,Aluva town 627979,0.7913157504193853,VEG,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,False
+ALU979-040,Aluva town 627979,0.12483042818572389,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-041,Aluva town 627979,0.276962442969238,NEW,DROP,Group T1,plain,Aluva,DROP,8.75,True,True
+ALU979-042,Aluva town 627979,0.9870593606342345,VEG,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,True,False
+ALU979-043,Aluva town 627979,0.79991321623521,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-044,Aluva town 627979,0.19369460259455143,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-045,Aluva town 627979,0.6049843393562767,NEW,HIGH,Group T1,plain,Aluva,HIGH,2.0,True,True
+ALU979-046,Aluva town 627979,0.9413068335084414,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-047,Aluva town 627979,0.25898727395025756,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-048,Aluva town 627979,0.9975901129773785,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-049,Aluva town 627979,0.648421622172295,,HIGH,Group T1,plain,Aluva,HIGH,2.0,False,
+ALU979-050,Aluva town 627979,0.023861962748305432,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-051,Aluva town 627979,0.8557194816844667,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-052,Aluva town 627979,0.12384375085271147,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-053,Aluva town 627979,0.16692071441349904,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-054,Aluva town 627979,0.25033778029284376,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-055,Aluva town 627979,0.2353716262322493,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-056,Aluva town 627979,0.3278872386508819,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-057,Aluva town 627979,0.5065643959410987,CLR,HIGH,Group T1,plain,Aluva,HIGH,2.0,True,True
+ALU979-058,Aluva town 627979,0.15331424999829046,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-059,Aluva town 627979,0.21428028864925797,NC,DROP,Group T1,plain,Aluva,DROP,8.75,True,False
+ALU979-060,Aluva town 627979,0.19611467787985357,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-061,Aluva town 627979,0.08934029613490041,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-062,Aluva town 627979,0.1621811670568544,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-063,Aluva town 627979,0.22469534362873375,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-064,Aluva town 627979,0.30888284732799237,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-065,Aluva town 627979,0.4484089374004401,,KEEP,Group T1,plain,Aluva,KEEP,1.5,False,
+ALU979-066,Aluva town 627979,0.09594069815816118,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-067,Aluva town 627979,0.09828317174533563,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-068,Aluva town 627979,0.19563883976044041,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-069,Aluva town 627979,0.3703399619411671,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-070,Aluva town 627979,0.9767806990510539,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-071,Aluva town 627979,0.12110688987852262,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-072,Aluva town 627979,0.9294053330601203,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-073,Aluva town 627979,0.03635544755145872,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-074,Aluva town 627979,0.8113148585312999,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-075,Aluva town 627979,0.4537248521346449,,KEEP,Group T1,plain,Aluva,KEEP,1.5,False,
+ALU979-076,Aluva town 627979,0.9965599154438681,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU979-077,Aluva town 627979,0.09253236588805663,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU979-078,Aluva town 627979,0.2601064456501956,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU980-001,Aluva town 627980,0.8965547530507628,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU980-002,Aluva town 627980,0.13509458011696798,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU980-003,Aluva town 627980,0.7466102854877934,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU980-004,Aluva town 627980,0.9101255350204491,,TOP,Group T1,plain,Aluva,TOP,3.8333333333333335,False,
+ALU980-005,Aluva town 627980,0.25878146535333946,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU980-006,Aluva town 627980,0.3267500577983943,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+ALU980-007,Aluva town 627980,0.2674930419899406,,DROP,Group T1,plain,Aluva,DROP,8.75,False,
+KAN007-001,Kanayannur town 628007,0.9888557184001494,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-002,Kanayannur town 628007,0.746521033451149,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-003,Kanayannur town 628007,0.9891850701918373,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-004,Kanayannur town 628007,0.978744572492172,CLR,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-005,Kanayannur town 628007,0.9966128474134418,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-006,Kanayannur town 628007,0.9293677658041918,CLR,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-007,Kanayannur town 628007,0.010497739119418821,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-008,Kanayannur town 628007,0.9609525500300901,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-009,Kanayannur town 628007,0.9637668613265024,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-010,Kanayannur town 628007,0.9442206089800456,NEW,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-011,Kanayannur town 628007,0.4647686516279523,CLR,KEEP,Group T2,plain,Kanayannur,KEEP,1.0,True,True
+KAN007-012,Kanayannur town 628007,0.5704868935944145,NC,HIGH,Group T2,plain,Kanayannur,HIGH,1.0,True,False
+KAN007-013,Kanayannur town 628007,0.9792741066856159,CLR,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-014,Kanayannur town 628007,0.6339222512903641,CLR,HIGH,Group T2,plain,Kanayannur,HIGH,1.0,True,True
+KAN007-015,Kanayannur town 628007,0.7395923239626262,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-016,Kanayannur town 628007,0.923171302123574,NEW,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-017,Kanayannur town 628007,0.9978404366573481,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-018,Kanayannur town 628007,0.8213358743789311,NEW,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-019,Kanayannur town 628007,0.17881022396921634,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-020,Kanayannur town 628007,0.1581777728565164,NEW,DROP,Group T2,plain,Kanayannur,DROP,2.875,True,True
+KAN007-021,Kanayannur town 628007,0.2003439697360989,NC,DROP,Group T2,plain,Kanayannur,DROP,2.875,True,False
+KAN007-022,Kanayannur town 628007,0.8142875868716641,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-023,Kanayannur town 628007,0.6589281896949584,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-024,Kanayannur town 628007,0.157514612052704,VEG,DROP,Group T2,plain,Kanayannur,DROP,2.875,True,False
+KAN007-025,Kanayannur town 628007,0.6835348902180918,CLR,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-026,Kanayannur town 628007,0.6731098369248465,CLR,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-027,Kanayannur town 628007,0.45167879706031877,NEW,KEEP,Group T2,plain,Kanayannur,KEEP,1.0,True,True
+KAN007-028,Kanayannur town 628007,0.9920308708417959,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-029,Kanayannur town 628007,0.14136262496318616,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-030,Kanayannur town 628007,0.13328307328701386,NC,DROP,Group T2,plain,Kanayannur,DROP,2.875,True,False
+KAN007-031,Kanayannur town 628007,0.9330411121160399,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-032,Kanayannur town 628007,0.28680966940716873,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-033,Kanayannur town 628007,0.25768129198314504,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-034,Kanayannur town 628007,0.2990091324705098,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-035,Kanayannur town 628007,0.8762563612291117,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-036,Kanayannur town 628007,0.33083157611587805,CLR,DROP,Group T2,plain,Kanayannur,DROP,2.875,True,True
+KAN007-037,Kanayannur town 628007,0.07295283911710547,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-038,Kanayannur town 628007,0.9786344470725644,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-039,Kanayannur town 628007,0.379954271561008,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-040,Kanayannur town 628007,0.9776409488042807,CLR,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-041,Kanayannur town 628007,0.8337753066369521,CLR,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN007-042,Kanayannur town 628007,0.22241217599700266,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-043,Kanayannur town 628007,0.05959717056414886,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN007-044,Kanayannur town 628007,0.8360998896796014,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN007-045,Kanayannur town 628007,0.4069749770777568,NEW,KEEP,Group T2,plain,Kanayannur,KEEP,1.0,True,True
+KAN007-046,Kanayannur town 628007,0.9971322508136302,CLR,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN009-001,Kanayannur town 628009,0.23026098740748677,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN009-002,Kanayannur town 628009,0.41557459209029834,CLR,KEEP,Group T2,plain,Kanayannur,KEEP,1.0,True,True
+KAN009-003,Kanayannur town 628009,0.08878000988303818,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN009-004,Kanayannur town 628009,0.2734388461272681,CLR,DROP,Group T2,plain,Kanayannur,DROP,2.875,True,True
+KAN009-005,Kanayannur town 628009,0.10722000441225052,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN009-006,Kanayannur town 628009,0.40272454451174616,CLR,KEEP,Group T2,plain,Kanayannur,KEEP,1.0,True,True
+KAN011-001,Kanayannur town 628011,0.6143590282712734,NEW,HIGH,Group T2,plain,Kanayannur,HIGH,1.0,True,True
+KAN011-002,Kanayannur town 628011,0.7466547861671512,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN011-003,Kanayannur town 628011,0.1393201016083247,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN012-001,Kanayannur town 628012,0.9317455625962363,NEW,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,True,True
+KAN012-002,Kanayannur town 628012,0.755409838084592,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN012-003,Kanayannur town 628012,0.9653427097436014,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN012-004,Kanayannur town 628012,0.5082973334330443,CLR,HIGH,Group T2,plain,Kanayannur,HIGH,1.0,True,True
+KAN012-005,Kanayannur town 628012,0.6274105094702107,CLR,HIGH,Group T2,plain,Kanayannur,HIGH,1.0,True,True
+KAN012-006,Kanayannur town 628012,0.8031767086855531,,TOP,Group T2,plain,Kanayannur,TOP,2.5833333333333335,False,
+KAN012-007,Kanayannur town 628012,0.06658414607145578,NEW,DROP,Group T2,plain,Kanayannur,DROP,2.875,True,True
+KAN012-008,Kanayannur town 628012,0.3100001580271419,,DROP,Group T2,plain,Kanayannur,DROP,2.875,False,
+KAN014-001,Kanayannur town 628014,0.6181959295853954,CLR,HIGH,Group T2,plain,Kanayannur,HIGH,1.0,True,True
+KAN014-002,Kanayannur town 628014,0.47709424080901774,VEG,KEEP,Group T2,plain,Kanayannur,KEEP,1.0,True,False
+KAN014-003,Kanayannur town 628014,0.08421143449216835,NC,DROP,Group T2,plain,Kanayannur,DROP,2.875,True,False
+KAN019-001,Kanayannur town 628019,0.9885823440223063,CLR,TOP,Group T3,plain,Kanayannur,TOP,1.0833333333333333,True,True
+KAN019-002,Kanayannur town 628019,0.9979927666747621,,TOP,Group T3,plain,Kanayannur,TOP,1.0833333333333333,False,
+KAN019-003,Kanayannur town 628019,0.6895180187844886,NC,TOP,Group T3,plain,Kanayannur,TOP,1.0833333333333333,True,False
+KAN019-004,Kanayannur town 628019,0.7303030918782359,NEW,TOP,Group T3,plain,Kanayannur,TOP,1.0833333333333333,True,True
+KAN019-005,Kanayannur town 628019,0.5047524660029146,CLR,HIGH,Group T3,plain,Kanayannur,HIGH,1.0,True,True
+KAN019-006,Kanayannur town 628019,0.6989588501776959,CLR,TOP,Group T3,plain,Kanayannur,TOP,1.0833333333333333,True,True
+KAN019-007,Kanayannur town 628019,0.6468756905945352,NC,HIGH,Group T3,plain,Kanayannur,HIGH,1.0,True,False
+KAN019-008,Kanayannur town 628019,0.20400658722463103,,DROP,Group T3,plain,Kanayannur,DROP,4.5,False,
+KAN019-009,Kanayannur town 628019,0.9852611327754944,CLR,TOP,Group T3,plain,Kanayannur,TOP,1.0833333333333333,True,True
+KAN019-010,Kanayannur town 628019,0.25688765097456734,,DROP,Group T3,plain,Kanayannur,DROP,4.5,False,
+KAN019-011,Kanayannur town 628019,0.46544079440551456,NC,KEEP,Group T3,plain,Kanayannur,KEEP,1.0,True,False
+KAN019-012,Kanayannur town 628019,0.7161117420102855,NEW,TOP,Group T3,plain,Kanayannur,TOP,1.0833333333333333,True,True
+KOC998-001,Kochi town 627998,0.5363419005817639,NEW,HIGH,Group T3,plain,Kochi,HIGH,1.0,True,True
+KOC998-002,Kochi town 627998,0.4482663905329448,CLR,KEEP,Group T3,plain,Kochi,KEEP,1.0,True,True
+KOC998-003,Kochi town 627998,0.13518676826062725,NEW,DROP,Group T3,plain,Kochi,DROP,4.5,True,True
+KOC998-004,Kochi town 627998,0.8171903927493619,NEW,TOP,Group T3,plain,Kochi,TOP,1.0833333333333333,True,True
+KUN957-001,Kunnathunad town 627957,0.8736255059798312,CLR,TOP,Group T3,plain,Kunnathunad,TOP,1.0833333333333333,True,True
+KUN957-002,Kunnathunad town 627957,0.31735508685945335,,DROP,Group T3,plain,Kunnathunad,DROP,4.5,False,
+KUN957-003,Kunnathunad town 627957,0.5212294546952777,VEG,HIGH,Group T3,plain,Kunnathunad,HIGH,1.0,True,False
+KUN957-004,Kunnathunad town 627957,0.45091378541576776,NEW,KEEP,Group T3,plain,Kunnathunad,KEEP,1.0,True,True
+KUN957-005,Kunnathunad town 627957,0.2774715972730871,VEG,DROP,Group T3,plain,Kunnathunad,DROP,4.5,True,False
+KUN957-006,Kunnathunad town 627957,0.9230484318160607,CLR,TOP,Group T3,plain,Kunnathunad,TOP,1.0833333333333333,True,True
+KUN957-007,Kunnathunad town 627957,0.42328017000149787,NC,KEEP,Group T3,plain,Kunnathunad,KEEP,1.0,True,False
+KUN957-008,Kunnathunad town 627957,0.3408958602773197,,DROP,Group T3,plain,Kunnathunad,DROP,4.5,False,
+KUN957-009,Kunnathunad town 627957,0.08780210796256481,,DROP,Group T3,plain,Kunnathunad,DROP,4.5,False,
+KUN957-010,Kunnathunad town 627957,0.11325777841243222,CLR,DROP,Group T3,plain,Kunnathunad,DROP,4.5,True,True
+KUN957-011,Kunnathunad town 627957,0.0863683826636084,,DROP,Group T3,plain,Kunnathunad,DROP,4.5,False,
+KUN957-012,Kunnathunad town 627957,0.0531746163473079,CLR,DROP,Group T3,plain,Kunnathunad,DROP,4.5,True,True
+KUN957-013,Kunnathunad town 627957,0.1362219133369223,,DROP,Group T3,plain,Kunnathunad,DROP,4.5,False,
+KUN957-014,Kunnathunad town 627957,0.10923095372432381,,DROP,Group T3,plain,Kunnathunad,DROP,4.5,False,
+KUN957-015,Kunnathunad town 627957,0.7151018899815987,CLR,TOP,Group T3,plain,Kunnathunad,TOP,1.0833333333333333,True,True
+KUN957-016,Kunnathunad town 627957,0.3849045855670515,,DROP,Group T3,plain,Kunnathunad,DROP,4.5,False,
+KUN957-017,Kunnathunad town 627957,0.034952508987097876,NC,DROP,Group T3,plain,Kunnathunad,DROP,4.5,True,False
+PAR984-001,Paravur town 627984,0.4482003681967591,CLR,KEEP,Group T3,plain,Paravur,KEEP,1.0,True,True
+PAR984-002,Paravur town 627984,0.40455893336759113,NC,KEEP,Group T3,plain,Paravur,KEEP,1.0,True,False
+PAR984-003,Paravur town 627984,0.31755561169469837,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-004,Paravur town 627984,0.7192398785719674,NEW,TOP,Group T3,plain,Paravur,TOP,1.0833333333333333,True,True
+PAR984-005,Paravur town 627984,0.16807815867459297,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-006,Paravur town 627984,0.2334254780713651,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-007,Paravur town 627984,0.14445609913890176,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-008,Paravur town 627984,0.03138146335479006,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-009,Paravur town 627984,0.11296438005739726,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-010,Paravur town 627984,0.12313014554126525,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-011,Paravur town 627984,0.10036688032116306,NC,DROP,Group T3,plain,Paravur,DROP,4.5,True,False
+PAR984-012,Paravur town 627984,0.56502829405159,NEW,HIGH,Group T3,plain,Paravur,HIGH,1.0,True,True
+PAR984-013,Paravur town 627984,0.37230806574539643,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-014,Paravur town 627984,0.18817533873752565,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-015,Paravur town 627984,0.030274623781012526,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-016,Paravur town 627984,0.09015269051947346,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-017,Paravur town 627984,0.05445617387940542,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-018,Paravur town 627984,0.02054455109145358,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR984-019,Paravur town 627984,0.023321064077406153,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR985-001,Paravur town 627985,0.5822523811986561,NC,HIGH,Group T3,plain,Paravur,HIGH,1.0,True,False
+PAR985-002,Paravur town 627985,0.34500700649202354,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR985-003,Paravur town 627985,0.2646028194206796,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR985-004,Paravur town 627985,0.9806214458564638,NEW,TOP,Group T3,plain,Paravur,TOP,1.0833333333333333,True,True
+PAR985-005,Paravur town 627985,0.3598992474529412,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR985-006,Paravur town 627985,0.09094678081127644,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR985-007,Paravur town 627985,0.11920004585001755,,DROP,Group T3,plain,Paravur,DROP,4.5,False,
+PAR985-008,Paravur town 627985,0.05551227297355944,NEW,DROP,Group T3,plain,Paravur,DROP,4.5,True,True
+PAR985-009,Paravur town 627985,0.09395565823420886,NC,DROP,Group T3,plain,Paravur,DROP,4.5,True,False
+PAR986-001,Paravur town 627986,0.5792199925454421,,HIGH,Group T4,plain,Paravur,HIGH,1.5,False,
+PAR986-002,Paravur town 627986,0.36711958125650707,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR986-003,Paravur town 627986,0.4896244822616374,NC,KEEP,Group T4,plain,Paravur,KEEP,1.0,True,False
+PAR986-004,Paravur town 627986,0.19676029023776603,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR986-005,Paravur town 627986,0.17989207464251983,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR986-006,Paravur town 627986,0.52658290867192,,HIGH,Group T4,plain,Paravur,HIGH,1.5,False,
+PAR986-007,Paravur town 627986,0.5108847614803859,,HIGH,Group T4,plain,Paravur,HIGH,1.5,False,
+PAR986-008,Paravur town 627986,0.14752767033141,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR986-009,Paravur town 627986,0.22965509929490455,CLR,DROP,Group T4,plain,Paravur,DROP,4.875,True,True
+PAR986-010,Paravur town 627986,0.16742845363464592,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR986-011,Paravur town 627986,0.8268247826503037,CLR,TOP,Group T4,plain,Paravur,TOP,2.5,True,True
+PAR986-012,Paravur town 627986,0.1201336308696769,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR986-013,Paravur town 627986,0.2526062626382571,NC,DROP,Group T4,plain,Paravur,DROP,4.875,True,False
+PAR986-014,Paravur town 627986,0.05784116310237463,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR986-015,Paravur town 627986,0.03688617171673557,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR986-016,Paravur town 627986,0.06419911349791244,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR986-017,Paravur town 627986,0.8905397156592904,,TOP,Group T4,plain,Paravur,TOP,2.5,False,
+PAR986-018,Paravur town 627986,0.03042355846264278,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR991-001,Paravur town 627991,0.13551153097687915,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR991-002,Paravur town 627991,0.11323864820173814,NEW,DROP,Group T4,plain,Paravur,DROP,4.875,True,True
+PAR991-003,Paravur town 627991,0.11107378420557007,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR991-004,Paravur town 627991,0.09080859819885413,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR991-005,Paravur town 627991,0.3868413804546342,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR991-006,Paravur town 627991,0.2574934071229476,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR991-007,Paravur town 627991,0.09805739708387062,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR991-008,Paravur town 627991,0.11223777254357445,CLR,DROP,Group T4,plain,Paravur,DROP,4.875,True,True
+PAR991-009,Paravur town 627991,0.19361917632658165,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR992-001,Paravur town 627992,0.8936282718096076,,TOP,Group T4,plain,Paravur,TOP,2.5,False,
+PAR992-002,Paravur town 627992,0.30874441657927654,NC,DROP,Group T4,plain,Paravur,DROP,4.875,True,False
+PAR992-003,Paravur town 627992,0.3282167941129392,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR992-004,Paravur town 627992,0.5902083050095988,CLR,HIGH,Group T4,plain,Paravur,HIGH,1.5,True,True
+PAR992-005,Paravur town 627992,0.5539529539625129,CLR,HIGH,Group T4,plain,Paravur,HIGH,1.5,True,True
+PAR992-006,Paravur town 627992,0.314965660963761,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR992-007,Paravur town 627992,0.18010024994166574,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR992-008,Paravur town 627992,0.035208146728153054,,DROP,Group T4,plain,Paravur,DROP,4.875,False,
+PAR288-001,Paravur town 803288,0.9871744000632109,NEW,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-002,Paravur town 803288,0.8903393021875321,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-003,Paravur town 803288,0.9591258053565341,CLR,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-004,Paravur town 803288,0.5385248129159139,NEW,HIGH,Group T4,plain,Kochi,HIGH,1.5,True,True
+PAR288-005,Paravur town 803288,0.5013097526830961,NEW,HIGH,Group T4,plain,Kochi,HIGH,1.5,True,True
+PAR288-006,Paravur town 803288,0.7982543621669725,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-007,Paravur town 803288,0.5989879699354836,CLR,HIGH,Group T4,plain,Kochi,HIGH,1.5,True,True
+PAR288-008,Paravur town 803288,0.8205837669024114,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-009,Paravur town 803288,0.9773855743069778,NEW,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-010,Paravur town 803288,0.5534034611670796,,HIGH,Group T4,plain,Kochi,HIGH,1.5,False,
+PAR288-011,Paravur town 803288,0.7350612598296564,NEW,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-012,Paravur town 803288,0.9990190267312917,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-013,Paravur town 803288,0.3723310986483165,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-014,Paravur town 803288,0.4785681596412501,NC,KEEP,Group T4,plain,Kochi,KEEP,1.0,True,False
+PAR288-015,Paravur town 803288,0.9626729352999372,CLR,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-016,Paravur town 803288,0.6976184551058426,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-017,Paravur town 803288,0.8757931801014999,CLR,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-018,Paravur town 803288,0.831908055564332,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-019,Paravur town 803288,0.7762893522604917,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-020,Paravur town 803288,0.7195423024115297,CLR,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-021,Paravur town 803288,0.6631075729232887,NEW,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-022,Paravur town 803288,0.6567591472538762,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-023,Paravur town 803288,0.5601701591026156,NEW,HIGH,Group T4,plain,Kochi,HIGH,1.5,True,True
+PAR288-024,Paravur town 803288,0.9768560569919236,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-025,Paravur town 803288,0.4557189939601605,NC,KEEP,Group T4,plain,Kochi,KEEP,1.0,True,False
+PAR288-026,Paravur town 803288,0.3283329266869256,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-027,Paravur town 803288,0.4853553085024604,NEW,KEEP,Group T4,plain,Kochi,KEEP,1.0,True,True
+PAR288-028,Paravur town 803288,0.2586267859867137,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-029,Paravur town 803288,0.9424904068694541,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-030,Paravur town 803288,0.9777585582748934,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-031,Paravur town 803288,0.8612079573866842,CLR,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-032,Paravur town 803288,0.7699376609542531,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-033,Paravur town 803288,0.12312868407577962,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-034,Paravur town 803288,0.3018331586914126,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-035,Paravur town 803288,0.9706777836723003,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-036,Paravur town 803288,0.3878029735261092,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-037,Paravur town 803288,0.98912857718653,CLR,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-038,Paravur town 803288,0.9955434255357845,NEW,TOP,Group T4,plain,Kochi,TOP,2.5,True,True
+PAR288-039,Paravur town 803288,0.025391968340129408,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-040,Paravur town 803288,0.45407716600847287,NEW,KEEP,Group T4,plain,Kochi,KEEP,1.0,True,True
+PAR288-041,Paravur town 803288,0.7730566235051575,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-042,Paravur town 803288,0.8714213887003965,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-043,Paravur town 803288,0.5833409695828912,NC,HIGH,Group T4,plain,Kochi,HIGH,1.5,True,False
+PAR288-044,Paravur town 803288,0.18066233398996673,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-045,Paravur town 803288,0.5152839150188442,NC,HIGH,Group T4,plain,Kochi,HIGH,1.5,True,False
+PAR288-046,Paravur town 803288,0.01392126930296229,NC,DROP,Group T4,plain,Kochi,DROP,4.875,True,False
+PAR288-047,Paravur town 803288,0.9999956004952638,,TOP,Group T4,plain,Kochi,TOP,2.5,False,
+PAR288-048,Paravur town 803288,0.056816273520978886,NEW,DROP,Group T4,plain,Kochi,DROP,4.875,True,True
+PAR288-049,Paravur town 803288,0.15737517912189228,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-050,Paravur town 803288,0.07053026289846603,,DROP,Group T4,plain,Kochi,DROP,4.875,False,
+PAR288-051,Paravur town 803288,0.08198515012142281,NC,DROP,Group T4,plain,Kochi,DROP,4.875,True,False
