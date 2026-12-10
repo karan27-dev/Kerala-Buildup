@@ -36,6 +36,7 @@ Label a sheet: `python tools/label_sheet.py S01 "NEW NC CLR ..."` (run inside `O
 | 8 | `python tools/label_sheet.py S01 "NEW NC ..."` | visual label of every patch (NEW, CLR, RENO, NC, VEG, NOIMG) | `labels.csv` |
 | 9 | `python tools/metrics_ab.py` (inside OUT_DIR) | Branch A TP/FP/FN/TN, precision, recall per cut-off; Branch B precision; A + B combined | `metrics.csv` |
 | 9b | `python tools/village_kmz.py kmz` (inside OUT_DIR) | one KMZ per village: Branch A / Branch B folders, every 10 m pixel coloured by label, score + Wayback card popup | `kmz/<Village>_plain_model.kmz` |
+| 9c | `python tools/village_kmz_pro.py <village_code> 0.48 kmz` | one-village evaluation KMZ: boundary, TP/FP/FN/TN tags, square pixels, score popups, Wayback before/after overlays per patch | `kmz/<Village>_plain_model_eval.kmz` |
 | 10 | optional `python tools/retrain_all_labels.py` | retrain Branch A score on all labels (`LABEL_DIR`) | new `model_L1.json` |
 | 11 | optional `python tools/report_pilot6.py` | research-style PDF, Branch A and Branch B tables + eval page | PDF |
 
