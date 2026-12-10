@@ -24,7 +24,7 @@ DW_BASE_MAX = 0.30      # P(built) Jan-Mar before-year median must be below this
 DW_RISE_MIN = 0.15      # after-year minus before-year, minus village drift
 DW_FEB_MIN = 0.15       # same check on February only
 DW_PERSIST_MONTHS = 2   # >= 2 of Jan/Feb/Mar hold the +0.15 same-month rise
-DW_MIN_PX = 4           # >= 4 connected 10 m pixels (400 m2)
+DW_MIN_PX = int(os.environ.get("DW_MIN_PX", 4))   # >= 4 connected 10 m pixels (400 m2); set 3 for 300 m2
 
 # ---------------- L1 logistic tiers (applied to Branch A) ----------------
 CUT_KEEP, CUT_HIGH, CUT_TOP = 0.40, 0.50, 0.65
@@ -54,6 +54,7 @@ def init():
     if not PROJECT:
         raise SystemExit('Set GEE_PROJECT=<your earth engine cloud project>')
     ee.Initialize(project=PROJECT)
+    ee.data.setMaxRetries(10)   # back off on "Too Many Requests" (restricted / busy projects)
 
 
 _GJ = None

@@ -6,6 +6,7 @@ Features come from: Dynamic World class probabilities (Jan-Mar median, Feb only,
 (NDVI, NDBI, BSI, brightness, SWIR; Cloud Score+ masked), Sentinel-1 (VV, VH), and 2 km built-up context."""
 import ee, csv, sys
 from config import *
+init()
 
 which = sys.argv[1] if len(sys.argv) > 1 else 'dw'
 SRC = {'dw': 'dw_patches.geojson', 'infill': 'infill_patches.geojson'}[which]
@@ -44,7 +45,7 @@ def s1(y, t):
 
 
 if __name__ == '__main__':
-    init()
+    pass
     feats = read_geojson(f'{OUT}/{SRC}')
     b0 = ee.ImageCollection([mm(Y0, m) for m in MONTHS]).median()
     b1 = ee.ImageCollection([mm(Y1, m) for m in MONTHS]).median()

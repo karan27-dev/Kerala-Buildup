@@ -1,5 +1,7 @@
 # Kerala New Construction Detection: Combined Pipeline (A to Z)
 
+> **Current approach: see [PLAIN_MODEL.md](PLAIN_MODEL.md)** — Branch A and Branch B on plain villages, reported separately then summed (`run_plain_model.sh`).
+
 > **How to use this file:** paste the whole file to Claude on the new PC, or open this folder in Claude Code and say "read START_HERE_PROMPT.md and run the pipeline". Everything needed is in this zip.
 
 ---

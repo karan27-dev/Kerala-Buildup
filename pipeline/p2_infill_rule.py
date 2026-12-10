@@ -15,6 +15,7 @@ Stage 2 - 5-check selection (patch means)
 Output: outputs/infill_candidates.geojson (stage 1), outputs/infill_patches.geojson (stage 2), outputs/infill_counts.csv"""
 import ee, csv
 from config import *
+init()
 
 CSP = ee.ImageCollection('GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED')
 DW = ee.ImageCollection('GOOGLE/DYNAMICWORLD/V1')
@@ -46,7 +47,7 @@ def selected(p):
 
 
 if __name__ == '__main__':
-    init()
+    pass
     MON = {(y, m): s2(f'{y}-{m:02d}-01', ee.Date(f'{y}-{m:02d}-01').advance(1, 'month')) for y in (Y0, Y1) for m in MONTHS}
     A0, A1 = s2(f'{Y0}-01-01', f'{Y0}-04-01'), s2(f'{Y1}-01-01', f'{Y1}-04-01')
     d_b = A1.select('bright').subtract(A0.select('bright'))

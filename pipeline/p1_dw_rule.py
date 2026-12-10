@@ -14,6 +14,7 @@ Output: outputs/dw_patches.geojson, outputs/dw_funnel.csv
 Run:  GEE_PROJECT=... VILLAGES=627965,627964 python p1_dw_rule.py"""
 import ee, csv
 from config import *
+init()
 
 DW = ee.ImageCollection('GOOGLE/DYNAMICWORLD/V1')
 
@@ -63,7 +64,7 @@ def run(code):
 
 
 if __name__ == '__main__':
-    init()
+    pass
     feats, funnel = [], []
     for code, name in villages():
         drift, st, pf = run(code)
